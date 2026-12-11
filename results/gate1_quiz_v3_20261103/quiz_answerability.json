@@ -1,7 +1,0 @@
-{
-  "rules_hash": "0efbcb03d73b70e607f183e7fa29255267cbd7bbe9e6a3cd3955fc4db24f5b62",
-  "checked": 40,
-  "method": "Reviewed skill facts and recorded per-question rule sentences; arithmetic deductions allowed.",
-  "questions_relying_on_unstated_facts": [],
-  "excluded_question_ids": []
-}

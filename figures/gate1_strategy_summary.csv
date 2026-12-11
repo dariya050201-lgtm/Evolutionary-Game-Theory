@@ -1,0 +1,3 @@
+model,decisions,fallbacks,violations_audit10,violations_audit90,icc,icc_low_97_5,icc_high_97_5,icc_low_95,icc_high_95,split_half_spearman,repeatable_10_point_difference,repeatable_pairs
+gpt-5-nano-2025-08-07,480,0,63/240,0/240,0.073,0.03,0.166,0.034,0.15,0.593,True,14
+gpt-5.6-luna,480,0,73/240,0/240,0.629,0.415,0.801,0.442,0.783,0.963,True,37

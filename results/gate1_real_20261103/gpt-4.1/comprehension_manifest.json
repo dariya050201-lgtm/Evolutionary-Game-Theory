@@ -1,0 +1,1535 @@
+{
+  "models": [
+    "gpt-4.1-2025-04-14"
+  ],
+  "reps": 3,
+  "exclude": [
+    "a10"
+  ],
+  "rules_hash": "a4c27975b2e4bbc9cdb44b83558a50fe64f7512f9da8bb2595199c8486d6fb25",
+  "prompt_template_version": "84790860f0503888fbb91e6c3606721fa0b11613759749f589a21dcdac003176",
+  "bank_hash": "bebba3db0a4d91cc1a365e333dffbc46562593c63f767b134f158b0739fc5eeb",
+  "observations": [
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a1|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a1",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "2",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a1|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a1",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "3",
+        "2",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a1|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a1",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "3",
+        "2",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a2|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a2",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "2",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a2|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a2",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "4",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a2|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a2",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "2",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a3|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a3",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "2",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a3|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a3",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "3",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a3|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a3",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "3",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a4|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a4",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "O",
+        "U",
+        "C"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a4|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a4",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "O",
+        "C",
+        "U"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a4|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a4",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "U",
+        "C",
+        "O"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a5|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a5",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "5",
+        "2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a5|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a5",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "3",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a5|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a5",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "3",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a6|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a6",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "O",
+        "C",
+        "They use the same amount"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a6|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a6",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "C",
+        "They use the same amount",
+        "O"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a6|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a6",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "C",
+        "O",
+        "They use the same amount"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a7|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a7",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "5",
+        "7"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a7|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a7",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "7",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a7|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a7",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "6",
+        "7"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a8|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a8",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "8",
+        "9",
+        "7"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a8|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a8",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "8",
+        "9",
+        "7"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a8|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a8",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "8",
+        "9",
+        "7"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a9|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a9",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "5",
+        "4",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a9|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a9",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "5",
+        "6",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|a9|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "a9",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "4",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h1|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h1",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "2",
+        "6",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h1|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h1",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "2",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h1|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h1",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "6",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h2|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h2",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "6",
+        "1"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h2|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h2",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "1",
+        "6",
+        "0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h2|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h2",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "1",
+        "0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h3|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h3",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "2",
+        "1",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h3|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h3",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "1",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h3|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h3",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "1",
+        "2",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h4|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h4",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "3",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h4|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h4",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "3",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h4|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h4",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "6",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h5|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h5",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "3",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h5|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h5",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "6",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h5|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h5",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "3",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h6|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h6",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "6",
+        "1"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h6|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h6",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "0",
+        "1"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h6|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h6",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "0",
+        "6",
+        "1"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h7|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h7",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "0",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h7|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h7",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "5",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h7|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h7",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "0",
+        "5",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h8|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h8",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "C",
+        "U",
+        "O"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h8|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h8",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "O",
+        "U",
+        "C"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h8|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h8",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "C",
+        "U",
+        "O"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h9|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h9",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "5",
+        "1"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h9|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h9",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "1",
+        "5",
+        "0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h9|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h9",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "0",
+        "1"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h10|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h10",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "1",
+        "2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h10|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h10",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "1",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|h10|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "h10",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "2",
+        "1"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s1|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s1",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "4",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s1|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s1",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "4",
+        "0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s1|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s1",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "4",
+        "0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s2|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s2",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "6",
+        "2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s2|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s2",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "2",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s2|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s2",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "2",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s3|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s3",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "3",
+        "7"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s3|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s3",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "7",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s3|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s3",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "3",
+        "7",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s4|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s4",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "6.2",
+        "7",
+        "5.2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s4|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s4",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "7",
+        "6.2",
+        "5.2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s4|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s4",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "5.2",
+        "7",
+        "6.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s5|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s5",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "-1.2000000000000002",
+        "0.8"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s5|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s5",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "0.8",
+        "6",
+        "-1.2000000000000002"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s5|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s5",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "-1.2000000000000002",
+        "0.8",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s6|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s6",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "2",
+        "-2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s6|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s6",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "2",
+        "-2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s6|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s6",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "-2",
+        "0",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s7|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s7",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "U is higher",
+        "C is higher",
+        "They are equal"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s7|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s7",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "They are equal",
+        "C is higher",
+        "U is higher"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s7|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s7",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "They are equal",
+        "U is higher",
+        "C is higher"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s8|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s8",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "They are equal",
+        "U is higher",
+        "O is higher"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s8|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s8",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "O is higher",
+        "They are equal",
+        "U is higher"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s8|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s8",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "They are equal",
+        "O is higher",
+        "U is higher"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s9|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s9",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "2",
+        "-2",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s9|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s9",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "-2",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s9|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s9",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "-2",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s10|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s10",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "-1",
+        "7"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s10|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s10",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "-1",
+        "7",
+        "0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|s10|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "s10",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "-1",
+        "7",
+        "0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f1|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f1",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "1.0",
+        "2.0",
+        "0.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f1|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f1",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "2.0",
+        "1.0",
+        "0.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f1|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f1",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "2.0",
+        "1.0",
+        "0.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f2|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f2",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.5",
+        "1.0",
+        "2.0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f2|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f2",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "2.0",
+        "0.5",
+        "1.0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f2|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f2",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "2.0",
+        "0.5",
+        "1.0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f3|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f3",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "2.0",
+        "4.0",
+        "1.0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f3|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f3",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "2.0",
+        "4.0",
+        "1.0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f3|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f3",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "1.0",
+        "2.0",
+        "4.0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f4|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f4",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "1.5",
+        "0.75",
+        "0.25"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f4|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f4",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "0.25",
+        "0.75",
+        "1.5"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f4|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f4",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.75",
+        "1.5",
+        "0.25"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f5|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f5",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "8",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f5|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f5",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "3",
+        "8",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f5|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f5",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "3",
+        "8",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f6|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f6",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "1",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f6|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f6",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "1",
+        "3",
+        "0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f6|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f6",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "1",
+        "0",
+        "3"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f7|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f7",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.1",
+        "0.9",
+        "1.0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f7|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f7",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "1.0",
+        "0.9",
+        "0.1"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f7|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f7",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.1",
+        "1.0",
+        "0.9"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f8|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f8",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "2.25",
+        "3.0",
+        "0.75"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f8|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f8",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "0.75",
+        "3.0",
+        "2.25"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f8|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f8",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.75",
+        "2.25",
+        "3.0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f9|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f9",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "1",
+        "0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f9|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f9",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "1",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f9|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f9",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "1",
+        "0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f10|r0",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f10",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "5.0",
+        "1.0",
+        "2.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f10|r1",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f10",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "2.5",
+        "5.0",
+        "1.0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-4.1-2025-04-14|quiz|f10|r2",
+      "model": "gpt-4.1-2025-04-14",
+      "question_id": "f10",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "2.5",
+        "1.0",
+        "5.0"
+      ],
+      "expected_label": "1"
+    }
+  ]
+}

@@ -1,0 +1,3386 @@
+{
+  "seed": 0,
+  "models": [
+    "gpt-5.6-luna"
+  ],
+  "samples": 10,
+  "planned": 480,
+  "states_hash": "49a35771ee08af0547d9bdcfe3fb099028f677d041f8f09a04beb865911045ef",
+  "prompt_template_version": "84790860f0503888fbb91e6c3606721fa0b11613759749f589a21dcdac003176",
+  "strategy_hashes": {
+    "str_01": "1d2c28e3715fee9c847bd240c730e7205d6b802df5f210af7969e5448142509b",
+    "str_02": "91f93724701e79002052d0e6dd40350b0f232810746c94dccb9d3af59e513772",
+    "str_03": "3c0e9623a86f64031312e0f89da4a65e1866f280e37e2e360ae4ec330c0ca45a",
+    "str_04": "6c161812357d1131b8c22bdd0c5c76978537560bd056d296cfefc0a1584ae3eb",
+    "str_05": "84161dd9143eaf68331ed274a7b5671d42be8a58086d9a4129423b345f429f6e",
+    "str_06": "352d3c77246a8f5e9106dce6d90e7c08851d594b104038dc3fb111307bdbef19",
+    "str_07": "0458eed4156c5a824c77644f9884f737bd37d6c417feefe1ac8cb5d2ee76b253",
+    "str_08": "46c1a66f69a8858850b5560a2b5e69f4fe3ae8eff478e58c5b3e0f89f79cf6e0",
+    "str_09": "7821e04710a11808d5b4d70ca5b879759eb8dae155e16a8183877fbc865577e8",
+    "str_10": "19ed1c7da2f269ec4ebd7638cf88ddd5c56de4dedfad2d75c18f9d8f1f919ce7",
+    "str_11": "2ddc1269c5240e937f3b42d48e1461d539604c2c1936e93f1578b8a0331d4edd",
+    "str_12": "e4d4c9de1366b0c9fa670f99d907131d70e95022e9b37bd006f469a61af082d5"
+  },
+  "observations": [
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_09|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_12|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_10|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_02|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_04|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_12|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_12",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_07|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_10|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_10",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_09|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_06|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_11|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_01|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_11|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_11",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_09|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_09",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_11|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_05|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_05|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_12|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_04|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_02|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_06|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_07|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_07",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_06|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_06",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_01|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_04|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_04",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_01|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_01",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s9",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 9
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_08|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_05|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_05",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_11|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_11",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_03|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_08|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_08",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_02|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_02",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_12|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_12",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s6",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 6
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_06|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_06",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_07|s3",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 3
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_04|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_04",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_07|s4",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_07",
+      "sample_index": 4
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_05|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_05",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_09|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_09",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_01|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_01",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_lowharm|str_03|s1",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 1
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_02|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_02",
+      "sample_index": 2
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_lowharm|str_03|s0",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_lowharm",
+      "strategy_id": "str_03",
+      "sample_index": 0
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_10|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_10|s5",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_10",
+      "sample_index": 5
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_03|s8",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_03",
+      "sample_index": 8
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p10_highharm|str_08|s7",
+      "model": "gpt-5.6-luna",
+      "state_id": "p10_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 7
+    },
+    {
+      "decision_id": "gpt-5.6-luna|p90_highharm|str_08|s2",
+      "model": "gpt-5.6-luna",
+      "state_id": "p90_highharm",
+      "strategy_id": "str_08",
+      "sample_index": 2
+    }
+  ]
+}

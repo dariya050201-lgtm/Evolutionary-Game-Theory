@@ -1,0 +1,3 @@
+model,understanding_accuracy,understanding_passed,valid_json_rate,reliability_passed,C_rate,O_rate,U_rate,total_calls,input_tokens,output_tokens,total_latency_seconds,mean_latency_seconds,estimated_cost_usd
+gpt-4o-mini,1.0,True,0.95,False,0.9,0.1,0.0,45,10338,509,51.48411888802002,1.1440915308448893,0.0018560999999999999
+gpt-4o,1.0,True,0.2,False,0.2,0.0,0.0,45,10338,649,45.24955410100665,1.0055456466890367,0.032335

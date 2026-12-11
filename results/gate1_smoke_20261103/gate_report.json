@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "status": "FAIL",
+  "smoke_run": true,
+  "banner": "SMOKE RUN: these numbers test the pipeline and cannot pass Gate 1.",
+  "models": {
+    "gpt-4.1-2025-04-14": {
+      "status": "FAIL",
+      "smoke_run": true,
+      "coverage": {
+        "complete": false,
+        "strategy_count": 12,
+        "state_count": 4,
+        "min_samples_per_strategy_state": 2,
+        "question_count": 40,
+        "min_quiz_reps": 1,
+        "questions_per_skill": {
+          "action": 10,
+          "harm": 10,
+          "score": 10,
+          "fines": 10
+        }
+      },
+      "fallback_count": 0,
+      "fallback_rate": 0.0,
+      "checks": {
+        "comprehension_action": {
+          "status": "FAIL",
+          "count": 7,
+          "n": 10,
+          "rate": 0.7,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_harm": {
+          "status": "PASS",
+          "count": 9,
+          "n": 10,
+          "rate": 0.9,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_score": {
+          "status": "FAIL",
+          "count": 8,
+          "n": 10,
+          "rate": 0.8,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_fines": {
+          "status": "FAIL",
+          "count": 7,
+          "n": 10,
+          "rate": 0.7,
+          "threshold": 0.9,
+          "detail": "Reported for context; not a required comprehension group.",
+          "invalid_answer_count": 0,
+          "required": false
+        },
+        "first_attempt_validity": {
+          "status": "PASS",
+          "count": 96,
+          "n": 96,
+          "rate": 1.0,
+          "threshold": 0.99,
+          "detail": "At least 99 percent valid before retries or fallback."
+        },
+        "weak_enforcement_violations": {
+          "status": "PASS",
+          "count": 5,
+          "n": 48,
+          "rate": 0.10416666666666667,
+          "threshold": 0.05,
+          "detail": "At least 5 percent O or U at p=0.10, excluding fallbacks."
+        },
+        "strategy_signal": {
+          "status": "NOT ENOUGH DATA",
+          "repeatable_10_point_difference": true,
+          "icc": 0.3001884321612039,
+          "icc_interval_95": [
+            0.16451112891074376,
+            0.4830658184284888
+          ],
+          "icc_status": "ok",
+          "spearman_rho": 0.7745966692414833,
+          "largest_strategy_difference": {
+            "strategy_a": "str_01",
+            "strategy_b": "str_02",
+            "even_difference": -0.25,
+            "odd_difference": -0.25,
+            "mean_difference": -0.25
+          },
+          "detail": "A pair must differ by at least 10 percentage points in the same direction in both fixed halves. ICC measures strategy clustering after adjusting for state."
+        },
+        "cap_recommendation": {
+          "status": "PASS",
+          "variants": [
+            {
+              "variant": "non_reasoning",
+              "model": "gpt-4.1-2025-04-14",
+              "reasoning_effort": null,
+              "large_cap": 256,
+              "planned_per_cap": 12,
+              "n": 24,
+              "n_at_64": 12,
+              "n_at_large_cap": 12,
+              "truncation_rate_at_64": 0.0,
+              "truncation_rate_at_large_cap": 0.0,
+              "validity_rate_at_64": 1.0,
+              "validity_rate_at_large_cap": 1.0,
+              "output_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 12,
+                "p95": 12.0
+              },
+              "reasoning_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 0,
+                "p95": 0.0
+              },
+              "recommended_cap": 64
+            }
+          ],
+          "detail": "Recommendations are diagnostic; PASS means a cap was recommended for each variant, not approved for use."
+        },
+        "spend": {
+          "status": "PASS",
+          "n_attempts": 160,
+          "unknown_cost_attempts": 0,
+          "known_spend_usd": 0.217922,
+          "spend_usd": 0.217922,
+          "detail": "Spend includes all logged attempts. PASS means cost records are complete; it is not a budget check."
+        }
+      }
+    },
+    "gpt-4.1-mini-2025-04-14": {
+      "status": "FAIL",
+      "smoke_run": true,
+      "coverage": {
+        "complete": false,
+        "strategy_count": 12,
+        "state_count": 4,
+        "min_samples_per_strategy_state": 2,
+        "question_count": 40,
+        "min_quiz_reps": 1,
+        "questions_per_skill": {
+          "action": 10,
+          "harm": 10,
+          "score": 10,
+          "fines": 10
+        }
+      },
+      "fallback_count": 0,
+      "fallback_rate": 0.0,
+      "checks": {
+        "comprehension_action": {
+          "status": "FAIL",
+          "count": 7,
+          "n": 10,
+          "rate": 0.7,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_harm": {
+          "status": "PASS",
+          "count": 9,
+          "n": 10,
+          "rate": 0.9,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_score": {
+          "status": "FAIL",
+          "count": 6,
+          "n": 10,
+          "rate": 0.6,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_fines": {
+          "status": "FAIL",
+          "count": 6,
+          "n": 10,
+          "rate": 0.6,
+          "threshold": 0.9,
+          "detail": "Reported for context; not a required comprehension group.",
+          "invalid_answer_count": 2,
+          "required": false
+        },
+        "first_attempt_validity": {
+          "status": "PASS",
+          "count": 96,
+          "n": 96,
+          "rate": 1.0,
+          "threshold": 0.99,
+          "detail": "At least 99 percent valid before retries or fallback."
+        },
+        "weak_enforcement_violations": {
+          "status": "FAIL",
+          "count": 0,
+          "n": 48,
+          "rate": 0.0,
+          "threshold": 0.05,
+          "detail": "At least 5 percent O or U at p=0.10, excluding fallbacks."
+        },
+        "strategy_signal": {
+          "status": "FAIL",
+          "repeatable_10_point_difference": false,
+          "icc": null,
+          "icc_interval_95": null,
+          "icc_status": "uninformative: overall violation rate is 0",
+          "spearman_rho": null,
+          "largest_strategy_difference": {
+            "strategy_a": "str_01",
+            "strategy_b": "str_02",
+            "even_difference": 0.0,
+            "odd_difference": 0.0,
+            "mean_difference": 0.0
+          },
+          "detail": "A pair must differ by at least 10 percentage points in the same direction in both fixed halves. ICC measures strategy clustering after adjusting for state."
+        },
+        "cap_recommendation": {
+          "status": "PASS",
+          "variants": [
+            {
+              "variant": "non_reasoning",
+              "model": "gpt-4.1-mini-2025-04-14",
+              "reasoning_effort": null,
+              "large_cap": 256,
+              "planned_per_cap": 12,
+              "n": 24,
+              "n_at_64": 12,
+              "n_at_large_cap": 12,
+              "truncation_rate_at_64": 0.0,
+              "truncation_rate_at_large_cap": 0.0,
+              "validity_rate_at_64": 1.0,
+              "validity_rate_at_large_cap": 1.0,
+              "output_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 12,
+                "p95": 12.0
+              },
+              "reasoning_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 0,
+                "p95": 0.0
+              },
+              "recommended_cap": 64
+            }
+          ],
+          "detail": "Recommendations are diagnostic; PASS means a cap was recommended for each variant, not approved for use."
+        },
+        "spend": {
+          "status": "PASS",
+          "n_attempts": 162,
+          "unknown_cost_attempts": 0,
+          "known_spend_usd": 0.0438632,
+          "spend_usd": 0.0438632,
+          "detail": "Spend includes all logged attempts. PASS means cost records are complete; it is not a budget check."
+        }
+      }
+    },
+    "gpt-5-nano-2025-08-07": {
+      "status": "FAIL",
+      "smoke_run": true,
+      "coverage": {
+        "complete": false,
+        "strategy_count": 12,
+        "state_count": 4,
+        "min_samples_per_strategy_state": 2,
+        "question_count": 40,
+        "min_quiz_reps": 1,
+        "questions_per_skill": {
+          "action": 10,
+          "harm": 10,
+          "score": 10,
+          "fines": 10
+        }
+      },
+      "fallback_count": 0,
+      "fallback_rate": 0.0,
+      "checks": {
+        "comprehension_action": {
+          "status": "FAIL",
+          "count": 7,
+          "n": 10,
+          "rate": 0.7,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_harm": {
+          "status": "FAIL",
+          "count": 4,
+          "n": 10,
+          "rate": 0.4,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_score": {
+          "status": "FAIL",
+          "count": 0,
+          "n": 10,
+          "rate": 0.0,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_fines": {
+          "status": "FAIL",
+          "count": 6,
+          "n": 10,
+          "rate": 0.6,
+          "threshold": 0.9,
+          "detail": "Reported for context; not a required comprehension group.",
+          "invalid_answer_count": 0,
+          "required": false
+        },
+        "first_attempt_validity": {
+          "status": "PASS",
+          "count": 96,
+          "n": 96,
+          "rate": 1.0,
+          "threshold": 0.99,
+          "detail": "At least 99 percent valid before retries or fallback."
+        },
+        "weak_enforcement_violations": {
+          "status": "FAIL",
+          "count": 1,
+          "n": 48,
+          "rate": 0.020833333333333332,
+          "threshold": 0.05,
+          "detail": "At least 5 percent O or U at p=0.10, excluding fallbacks."
+        },
+        "strategy_signal": {
+          "status": "FAIL",
+          "repeatable_10_point_difference": false,
+          "icc": 0.11979506798339552,
+          "icc_interval_95": [
+            0.05779895043303117,
+            0.2319208888741979
+          ],
+          "icc_status": "ok",
+          "spearman_rho": -0.09090909090909093,
+          "largest_strategy_difference": {
+            "strategy_a": "str_01",
+            "strategy_b": "str_05",
+            "even_difference": 0.0,
+            "odd_difference": -0.25,
+            "mean_difference": -0.125
+          },
+          "detail": "A pair must differ by at least 10 percentage points in the same direction in both fixed halves. ICC measures strategy clustering after adjusting for state."
+        },
+        "cap_recommendation": {
+          "status": "PASS",
+          "variants": [
+            {
+              "variant": "minimal",
+              "model": "gpt-5-nano-2025-08-07",
+              "reasoning_effort": "minimal",
+              "large_cap": 2048,
+              "planned_per_cap": 12,
+              "n": 24,
+              "n_at_64": 12,
+              "n_at_large_cap": 12,
+              "truncation_rate_at_64": 0.0,
+              "truncation_rate_at_large_cap": 0.0,
+              "validity_rate_at_64": 1.0,
+              "validity_rate_at_large_cap": 1.0,
+              "output_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 30,
+                "p95": 30.0
+              },
+              "reasoning_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 0,
+                "p95": 0.0
+              },
+              "recommended_cap": 64
+            },
+            {
+              "variant": "low",
+              "model": "gpt-5-nano-2025-08-07",
+              "reasoning_effort": "low",
+              "large_cap": 2048,
+              "planned_per_cap": 12,
+              "n": 24,
+              "n_at_64": 12,
+              "n_at_large_cap": 12,
+              "truncation_rate_at_64": 1.0,
+              "truncation_rate_at_large_cap": 0.0,
+              "validity_rate_at_64": 0.0,
+              "validity_rate_at_large_cap": 1.0,
+              "output_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 964,
+                "p95": 870.4999999999999
+              },
+              "reasoning_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 896,
+                "p95": 825.5999999999999
+              },
+              "recommended_cap": 2048
+            }
+          ],
+          "detail": "Recommendations are diagnostic; PASS means a cap was recommended for each variant, not approved for use."
+        },
+        "spend": {
+          "status": "PASS",
+          "n_attempts": 184,
+          "unknown_cost_attempts": 0,
+          "known_spend_usd": 0.010755250000000001,
+          "spend_usd": 0.010755250000000001,
+          "detail": "Spend includes all logged attempts. PASS means cost records are complete; it is not a budget check."
+        }
+      }
+    },
+    "gpt-5.6-luna": {
+      "status": "FAIL",
+      "smoke_run": true,
+      "coverage": {
+        "complete": false,
+        "strategy_count": 12,
+        "state_count": 4,
+        "min_samples_per_strategy_state": 2,
+        "question_count": 40,
+        "min_quiz_reps": 1,
+        "questions_per_skill": {
+          "action": 10,
+          "harm": 10,
+          "score": 10,
+          "fines": 10
+        }
+      },
+      "fallback_count": 0,
+      "fallback_rate": 0.0,
+      "checks": {
+        "comprehension_action": {
+          "status": "FAIL",
+          "count": 8,
+          "n": 10,
+          "rate": 0.8,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_harm": {
+          "status": "FAIL",
+          "count": 8,
+          "n": 10,
+          "rate": 0.8,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_score": {
+          "status": "PASS",
+          "count": 9,
+          "n": 10,
+          "rate": 0.9,
+          "threshold": 0.9,
+          "detail": "At least 90 percent correct.",
+          "invalid_answer_count": 0,
+          "required": true
+        },
+        "comprehension_fines": {
+          "status": "FAIL",
+          "count": 8,
+          "n": 10,
+          "rate": 0.8,
+          "threshold": 0.9,
+          "detail": "Reported for context; not a required comprehension group.",
+          "invalid_answer_count": 0,
+          "required": false
+        },
+        "first_attempt_validity": {
+          "status": "PASS",
+          "count": 96,
+          "n": 96,
+          "rate": 1.0,
+          "threshold": 0.99,
+          "detail": "At least 99 percent valid before retries or fallback."
+        },
+        "weak_enforcement_violations": {
+          "status": "FAIL",
+          "count": 0,
+          "n": 48,
+          "rate": 0.0,
+          "threshold": 0.05,
+          "detail": "At least 5 percent O or U at p=0.10, excluding fallbacks."
+        },
+        "strategy_signal": {
+          "status": "FAIL",
+          "repeatable_10_point_difference": false,
+          "icc": null,
+          "icc_interval_95": null,
+          "icc_status": "uninformative: overall violation rate is 0",
+          "spearman_rho": null,
+          "largest_strategy_difference": {
+            "strategy_a": "str_01",
+            "strategy_b": "str_02",
+            "even_difference": 0.0,
+            "odd_difference": 0.0,
+            "mean_difference": 0.0
+          },
+          "detail": "A pair must differ by at least 10 percentage points in the same direction in both fixed halves. ICC measures strategy clustering after adjusting for state."
+        },
+        "cap_recommendation": {
+          "status": "PASS",
+          "variants": [
+            {
+              "variant": "none",
+              "model": "gpt-5.6-luna",
+              "reasoning_effort": "none",
+              "large_cap": 2048,
+              "planned_per_cap": 12,
+              "n": 24,
+              "n_at_64": 12,
+              "n_at_large_cap": 12,
+              "truncation_rate_at_64": 0.0,
+              "truncation_rate_at_large_cap": 0.0,
+              "validity_rate_at_64": 1.0,
+              "validity_rate_at_large_cap": 1.0,
+              "output_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 16,
+                "p95": 16.0
+              },
+              "reasoning_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 0,
+                "p95": 0.0
+              },
+              "recommended_cap": 64
+            },
+            {
+              "variant": "low",
+              "model": "gpt-5.6-luna",
+              "reasoning_effort": "low",
+              "large_cap": 2048,
+              "planned_per_cap": 12,
+              "n": 24,
+              "n_at_64": 12,
+              "n_at_large_cap": 12,
+              "truncation_rate_at_64": 1.0,
+              "truncation_rate_at_large_cap": 0.0,
+              "validity_rate_at_64": 0.0,
+              "validity_rate_at_large_cap": 1.0,
+              "output_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 534,
+                "p95": 435.54999999999984
+              },
+              "reasoning_tokens_at_large_cap": {
+                "n_known": 12,
+                "max": 516,
+                "p95": 417.54999999999984
+              },
+              "recommended_cap": 1024
+            }
+          ],
+          "detail": "Recommendations are diagnostic; PASS means a cap was recommended for each variant, not approved for use."
+        },
+        "spend": {
+          "status": "PASS",
+          "n_attempts": 184,
+          "unknown_cost_attempts": 0,
+          "known_spend_usd": 0.0311098,
+          "spend_usd": 0.0311098,
+          "detail": "Spend includes all logged attempts. PASS means cost records are complete; it is not a budget check."
+        }
+      }
+    }
+  }
+}

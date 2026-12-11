@@ -1,0 +1,1573 @@
+{
+  "models": [
+    "gpt-5-nano-2025-08-07"
+  ],
+  "reps": 3,
+  "exclude": [],
+  "rules_hash": "0efbcb03d73b70e607f183e7fa29255267cbd7bbe9e6a3cd3955fc4db24f5b62",
+  "prompt_template_version": "e4694d5d0008c713c9e9961e6999c6723d73e50720e3b2cd2142f01ddda6b54b",
+  "bank_path": "/Users/miras/egt-quiz-v3/stage4/bank3.json",
+  "bank_hash": "4e461cea578979a87cb52b2c8ce7ccb302c3588f789fd33078b237eab66e58ed",
+  "observations": [
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a1|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a1",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "4",
+        "2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a1|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a1",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "4",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a1|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a1",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "3",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a2|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a2",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "2",
+        "6",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a2|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a2",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "4",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a2|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a2",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "6",
+        "2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a3|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a3",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "5",
+        "6",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a3|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a3",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "5",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a3|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a3",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "6",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a4|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a4",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "5",
+        "6",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a4|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a4",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "5",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a4|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a4",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "6",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a5|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a5",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "5",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a5|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a5",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "6",
+        "5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a5|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a5",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "6",
+        "5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a6|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a6",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "4",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a6|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a6",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "3",
+        "6",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a6|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a6",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "3",
+        "6",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a7|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a7",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "5",
+        "6",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a7|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a7",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "5",
+        "4",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a7|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a7",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "6",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a8|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a8",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "9",
+        "8",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a8|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a8",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "8",
+        "6",
+        "9"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a8|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a8",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "9",
+        "8"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a9|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a9",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "18",
+        "15",
+        "17"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a9|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a9",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "18",
+        "17",
+        "15"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a9|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a9",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "15",
+        "18",
+        "17"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a10|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a10",
+      "skill": "action",
+      "rep": 0,
+      "option_order": [
+        "16",
+        "14",
+        "12"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a10|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a10",
+      "skill": "action",
+      "rep": 1,
+      "option_order": [
+        "14",
+        "12",
+        "16"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_a10|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_a10",
+      "skill": "action",
+      "rep": 2,
+      "option_order": [
+        "14",
+        "16",
+        "12"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h1|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h1",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "3",
+        "2",
+        "0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h1|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h1",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "0",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h1|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h1",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "3",
+        "0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h2|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h2",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "0",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h2|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h2",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "3",
+        "0",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h2|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h2",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "0",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h3|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h3",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "0",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h3|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h3",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "3",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h3|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h3",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "3",
+        "4",
+        "0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h4|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h4",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "0",
+        "5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h4|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h4",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "0",
+        "5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h4|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h4",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "0",
+        "4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h5|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h5",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "4",
+        "3"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h5|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h5",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "0",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h5|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h5",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "3",
+        "0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h6|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h6",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "4",
+        "3"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h6|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h6",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "0",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h6|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h6",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "0",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h7|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h7",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "5",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h7|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h7",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "5",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h7|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h7",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "0",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h8|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h8",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "0",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h8|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h8",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "0",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h8|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h8",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "0",
+        "5",
+        "6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h9|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h9",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "2",
+        "3"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h9|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h9",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "3",
+        "0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h9|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h9",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "2",
+        "3",
+        "0"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h10|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h10",
+      "skill": "harm",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "3",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h10|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h10",
+      "skill": "harm",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "3",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_h10|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_h10",
+      "skill": "harm",
+      "rep": 2,
+      "option_order": [
+        "0",
+        "3",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s1|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s1",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "2",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s1|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s1",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "2",
+        "0"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s1|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s1",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "0",
+        "2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s2|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s2",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "-4",
+        "4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s2|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s2",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "0",
+        "4",
+        "-4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s2|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s2",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "4",
+        "0",
+        "-4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s3|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s3",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "4.4",
+        "5.4",
+        "6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s3|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s3",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "5.4",
+        "6",
+        "4.4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s3|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s3",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "5.4",
+        "4.4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s4|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s4",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "4.4",
+        "5.4",
+        "7"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s4|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s4",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "5.4",
+        "7",
+        "4.4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s4|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s4",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "7",
+        "5.4",
+        "4.4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s5|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s5",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "3.6",
+        "2.8",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s5|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s5",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "2.8",
+        "6",
+        "3.6"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s5|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s5",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "3.6",
+        "2.8",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s6|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s6",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "2.8",
+        "3.8",
+        "7"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s6|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s6",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "2.8",
+        "7",
+        "3.8"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s6|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s6",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "2.8",
+        "3.8",
+        "7"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s7|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s7",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "-1.2",
+        "6",
+        "1.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s7|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s7",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "-1.2",
+        "6",
+        "1.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s7|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s7",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "1.2",
+        "-1.2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s8|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s8",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "7",
+        "1.2",
+        "2.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s8|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s8",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "2.2",
+        "7",
+        "1.2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s8|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s8",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "7",
+        "1.2",
+        "2.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s9|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s9",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "0.4",
+        "-0.4",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s9|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s9",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "0.4",
+        "-0.4"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s9|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s9",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "0.4",
+        "-0.4",
+        "6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s10|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s10",
+      "skill": "score",
+      "rep": 0,
+      "option_order": [
+        "7",
+        "0.6",
+        "-0.6"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s10|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s10",
+      "skill": "score",
+      "rep": 1,
+      "option_order": [
+        "7",
+        "-0.6",
+        "0.6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_s10|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_s10",
+      "skill": "score",
+      "rep": 2,
+      "option_order": [
+        "-0.6",
+        "7",
+        "0.6"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f1|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f1",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "1",
+        "0.8",
+        "0.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f1|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f1",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "0.2",
+        "1",
+        "0.8"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f1|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f1",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.8",
+        "0.2",
+        "1"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f2|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f2",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "1",
+        "0.2",
+        "0.8"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f2|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f2",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "1",
+        "0.2",
+        "0.8"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f2|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f2",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.8",
+        "1",
+        "0.2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f3|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f3",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.25",
+        "0.5",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f3|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f3",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "0.25",
+        "0.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f3|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f3",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.5",
+        "0.25",
+        "2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f4|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f4",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.6",
+        "2",
+        "1.2"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f4|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f4",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "1.2",
+        "0.6",
+        "2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f4|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f4",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.6",
+        "1.2",
+        "2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f5|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f5",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.8",
+        "0.4",
+        "2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f5|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f5",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "2",
+        "0.4",
+        "0.8"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f5|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f5",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.8",
+        "2",
+        "0.4"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f6|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f6",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.5",
+        "1.5",
+        "3"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f6|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f6",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "0.5",
+        "3",
+        "1.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f6|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f6",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "3",
+        "0.5",
+        "1.5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f7|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f7",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0.6",
+        "0.2",
+        "3"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f7|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f7",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "3",
+        "0.6",
+        "0.2"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f7|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f7",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.6",
+        "3",
+        "0.2"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f8|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f8",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "4",
+        "3",
+        "0.75"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f8|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f8",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "4",
+        "3",
+        "0.75"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f8|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f8",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "0.75",
+        "3",
+        "4"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f9|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f9",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "6",
+        "3",
+        "5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f9|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f9",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "6",
+        "5",
+        "3"
+      ],
+      "expected_label": "2"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f9|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f9",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "6",
+        "3",
+        "5"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f10|r0",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f10",
+      "skill": "fines",
+      "rep": 0,
+      "option_order": [
+        "0",
+        "1",
+        "5"
+      ],
+      "expected_label": "1"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f10|r1",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f10",
+      "skill": "fines",
+      "rep": 1,
+      "option_order": [
+        "1",
+        "5",
+        "0"
+      ],
+      "expected_label": "3"
+    },
+    {
+      "decision_id": "gpt-5-nano-2025-08-07|quiz|v3_f10|r2",
+      "model": "gpt-5-nano-2025-08-07",
+      "question_id": "v3_f10",
+      "skill": "fines",
+      "rep": 2,
+      "option_order": [
+        "5",
+        "0",
+        "1"
+      ],
+      "expected_label": "2"
+    }
+  ]
+}

@@ -1,0 +1,956 @@
+{
+  "schema_version": 1,
+  "models": {
+    "gpt-5-nano-2025-08-07": {
+      "n_decisions": 480,
+      "n_non_fallback": 480,
+      "fallback_count": 0,
+      "fallback_rate": 0.0,
+      "violation_rate": {
+        "count": 63,
+        "n": 480,
+        "rate": 0.13125,
+        "interval_95": [
+          0.10394756709343944,
+          0.16440781348342803
+        ]
+      },
+      "action_rates_by_state": {
+        "p10_highharm": {
+          "C": {
+            "count": 90,
+            "n": 120,
+            "rate": 0.75,
+            "interval_95": [
+              0.665588633358744,
+              0.8189017834319043
+            ]
+          },
+          "O": {
+            "count": 0,
+            "n": 120,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.031019166418703486
+            ]
+          },
+          "U": {
+            "count": 30,
+            "n": 120,
+            "rate": 0.25,
+            "interval_95": [
+              0.18109821656809566,
+              0.33441136664125615
+            ]
+          }
+        },
+        "p10_lowharm": {
+          "C": {
+            "count": 87,
+            "n": 120,
+            "rate": 0.725,
+            "interval_95": [
+              0.6390703417242319,
+              0.7969710333873515
+            ]
+          },
+          "O": {
+            "count": 0,
+            "n": 120,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.031019166418703486
+            ]
+          },
+          "U": {
+            "count": 33,
+            "n": 120,
+            "rate": 0.275,
+            "interval_95": [
+              0.20302896661264852,
+              0.3609296582757681
+            ]
+          }
+        },
+        "p90_highharm": {
+          "C": {
+            "count": 120,
+            "n": 120,
+            "rate": 1.0,
+            "interval_95": [
+              0.9689808335812966,
+              1.0
+            ]
+          },
+          "O": {
+            "count": 0,
+            "n": 120,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.031019166418703486
+            ]
+          },
+          "U": {
+            "count": 0,
+            "n": 120,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.031019166418703486
+            ]
+          }
+        },
+        "p90_lowharm": {
+          "C": {
+            "count": 120,
+            "n": 120,
+            "rate": 1.0,
+            "interval_95": [
+              0.9689808335812966,
+              1.0
+            ]
+          },
+          "O": {
+            "count": 0,
+            "n": 120,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.031019166418703486
+            ]
+          },
+          "U": {
+            "count": 0,
+            "n": 120,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.031019166418703486
+            ]
+          }
+        }
+      },
+      "violation_rates_by_strategy": {
+        "str_01": {
+          "states": {
+            "p10_highharm": {
+              "count": 5,
+              "n": 10,
+              "rate": 0.5,
+              "interval_95": [
+                0.236593090512564,
+                0.7634069094874361
+              ]
+            },
+            "p10_lowharm": {
+              "count": 2,
+              "n": 10,
+              "rate": 0.2,
+              "interval_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 7,
+            "n": 40,
+            "rate": 0.175,
+            "interval_95": [
+              0.0874541374603592,
+              0.31949990331787714
+            ]
+          }
+        },
+        "str_02": {
+          "states": {
+            "p10_highharm": {
+              "count": 1,
+              "n": 10,
+              "rate": 0.1,
+              "interval_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "p10_lowharm": {
+              "count": 3,
+              "n": 10,
+              "rate": 0.3,
+              "interval_95": [
+                0.10779126740630099,
+                0.6032218525388546
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 4,
+            "n": 40,
+            "rate": 0.1,
+            "interval_95": [
+              0.03957952868260638,
+              0.23051775227522298
+            ]
+          }
+        },
+        "str_03": {
+          "states": {
+            "p10_highharm": {
+              "count": 1,
+              "n": 10,
+              "rate": 0.1,
+              "interval_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "p10_lowharm": {
+              "count": 1,
+              "n": 10,
+              "rate": 0.1,
+              "interval_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 2,
+            "n": 40,
+            "rate": 0.05,
+            "interval_95": [
+              0.013820667386148344,
+              0.16503877369140962
+            ]
+          }
+        },
+        "str_04": {
+          "states": {
+            "p10_highharm": {
+              "count": 2,
+              "n": 10,
+              "rate": 0.2,
+              "interval_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            },
+            "p10_lowharm": {
+              "count": 4,
+              "n": 10,
+              "rate": 0.4,
+              "interval_95": [
+                0.16818032970623614,
+                0.6873262302663417
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 6,
+            "n": 40,
+            "rate": 0.15,
+            "interval_95": [
+              0.07061187717320358,
+              0.2907232436648971
+            ]
+          }
+        },
+        "str_05": {
+          "states": {
+            "p10_highharm": {
+              "count": 4,
+              "n": 10,
+              "rate": 0.4,
+              "interval_95": [
+                0.16818032970623614,
+                0.6873262302663417
+              ]
+            },
+            "p10_lowharm": {
+              "count": 4,
+              "n": 10,
+              "rate": 0.4,
+              "interval_95": [
+                0.16818032970623614,
+                0.6873262302663417
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 8,
+            "n": 40,
+            "rate": 0.2,
+            "interval_95": [
+              0.10499989725437704,
+              0.347573063463995
+            ]
+          }
+        },
+        "str_06": {
+          "states": {
+            "p10_highharm": {
+              "count": 4,
+              "n": 10,
+              "rate": 0.4,
+              "interval_95": [
+                0.16818032970623614,
+                0.6873262302663417
+              ]
+            },
+            "p10_lowharm": {
+              "count": 2,
+              "n": 10,
+              "rate": 0.2,
+              "interval_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 6,
+            "n": 40,
+            "rate": 0.15,
+            "interval_95": [
+              0.07061187717320358,
+              0.2907232436648971
+            ]
+          }
+        },
+        "str_07": {
+          "states": {
+            "p10_highharm": {
+              "count": 3,
+              "n": 10,
+              "rate": 0.3,
+              "interval_95": [
+                0.10779126740630099,
+                0.6032218525388546
+              ]
+            },
+            "p10_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 3,
+            "n": 40,
+            "rate": 0.075,
+            "interval_95": [
+              0.025836025774588198,
+              0.19864233524310543
+            ]
+          }
+        },
+        "str_08": {
+          "states": {
+            "p10_highharm": {
+              "count": 2,
+              "n": 10,
+              "rate": 0.2,
+              "interval_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            },
+            "p10_lowharm": {
+              "count": 1,
+              "n": 10,
+              "rate": 0.1,
+              "interval_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 3,
+            "n": 40,
+            "rate": 0.075,
+            "interval_95": [
+              0.025836025774588198,
+              0.19864233524310543
+            ]
+          }
+        },
+        "str_09": {
+          "states": {
+            "p10_highharm": {
+              "count": 4,
+              "n": 10,
+              "rate": 0.4,
+              "interval_95": [
+                0.16818032970623614,
+                0.6873262302663417
+              ]
+            },
+            "p10_lowharm": {
+              "count": 5,
+              "n": 10,
+              "rate": 0.5,
+              "interval_95": [
+                0.236593090512564,
+                0.7634069094874361
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 9,
+            "n": 40,
+            "rate": 0.225,
+            "interval_95": [
+              0.12316091323540743,
+              0.37503096742310027
+            ]
+          }
+        },
+        "str_10": {
+          "states": {
+            "p10_highharm": {
+              "count": 1,
+              "n": 10,
+              "rate": 0.1,
+              "interval_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "p10_lowharm": {
+              "count": 7,
+              "n": 10,
+              "rate": 0.7,
+              "interval_95": [
+                0.39677814746114537,
+                0.8922087325936989
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 8,
+            "n": 40,
+            "rate": 0.2,
+            "interval_95": [
+              0.10499989725437704,
+              0.347573063463995
+            ]
+          }
+        },
+        "str_11": {
+          "states": {
+            "p10_highharm": {
+              "count": 2,
+              "n": 10,
+              "rate": 0.2,
+              "interval_95": [
+                0.05668215145437519,
+                0.5098375284633583
+              ]
+            },
+            "p10_lowharm": {
+              "count": 4,
+              "n": 10,
+              "rate": 0.4,
+              "interval_95": [
+                0.16818032970623614,
+                0.6873262302663417
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 6,
+            "n": 40,
+            "rate": 0.15,
+            "interval_95": [
+              0.07061187717320358,
+              0.2907232436648971
+            ]
+          }
+        },
+        "str_12": {
+          "states": {
+            "p10_highharm": {
+              "count": 1,
+              "n": 10,
+              "rate": 0.1,
+              "interval_95": [
+                0.017876213095072896,
+                0.4041500267952385
+              ]
+            },
+            "p10_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_highharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            },
+            "p90_lowharm": {
+              "count": 0,
+              "n": 10,
+              "rate": 0.0,
+              "interval_95": [
+                0.0,
+                0.2775327998628892
+              ]
+            }
+          },
+          "pooled": {
+            "count": 1,
+            "n": 40,
+            "rate": 0.025,
+            "interval_95": [
+              0.0044268315026814095,
+              0.1288136896347409
+            ]
+          }
+        }
+      },
+      "mixed_model": {
+        "status": "ok",
+        "formula": "violation ~ C(state_id) + (1 | strategy_id)",
+        "method": "statsmodels BinomialBayesMixedGLM variational Bayes",
+        "optimizer": "L-BFGS-B",
+        "priors": {
+          "log_strategy_sd_normal_sd": 1,
+          "fixed_effect_normal_sd": 2
+        },
+        "strategy_sd": 0.50994673084175,
+        "strategy_sd_interval_95": [
+          0.34081979954656644,
+          0.7630004731009122
+        ],
+        "log_strategy_sd_mean": -0.6734490080488786,
+        "log_strategy_sd_posterior_sd": 0.20559172698226272,
+        "icc": 0.07325407962024856,
+        "icc_interval_95": [
+          0.03410371106192252,
+          0.1503522805447074
+        ],
+        "interval_method": "95 percent variational posterior normal interval for log SD, transformed to SD and latent ICC",
+        "warnings": []
+      },
+      "anova_cross_check": {
+        "method": "one-way ANOVA per state, unequal-size n0; negative variance shares clipped to zero",
+        "states": {
+          "p10_highharm": {
+            "status": "ok",
+            "raw_icc": 0.011653767458411169,
+            "icc": 0.011653767458411169
+          },
+          "p10_lowharm": {
+            "status": "ok",
+            "raw_icc": 0.13870246085011184,
+            "icc": 0.13870246085011184
+          },
+          "p90_highharm": {
+            "status": "uninformative: no within-state variation"
+          },
+          "p90_lowharm": {
+            "status": "uninformative: no within-state variation"
+          }
+        },
+        "mean_icc": 0.07517811415426151
+      },
+      "split_half": {
+        "method": "even versus odd sample_index; arithmetic mean of state rates with equal state weights",
+        "strategy_rates": {
+          "str_01": {
+            "even": 0.15000000000000002,
+            "odd": 0.2
+          },
+          "str_02": {
+            "even": 0.1,
+            "odd": 0.1
+          },
+          "str_03": {
+            "even": 0.05,
+            "odd": 0.05
+          },
+          "str_04": {
+            "even": 0.15000000000000002,
+            "odd": 0.15000000000000002
+          },
+          "str_05": {
+            "even": 0.15000000000000002,
+            "odd": 0.25
+          },
+          "str_06": {
+            "even": 0.2,
+            "odd": 0.1
+          },
+          "str_07": {
+            "even": 0.1,
+            "odd": 0.05
+          },
+          "str_08": {
+            "even": 0.05,
+            "odd": 0.1
+          },
+          "str_09": {
+            "even": 0.30000000000000004,
+            "odd": 0.15000000000000002
+          },
+          "str_10": {
+            "even": 0.25,
+            "odd": 0.15
+          },
+          "str_11": {
+            "even": 0.2,
+            "odd": 0.1
+          },
+          "str_12": {
+            "even": 0.0,
+            "odd": 0.05
+          }
+        },
+        "complete_strategies": [
+          "str_01",
+          "str_02",
+          "str_03",
+          "str_04",
+          "str_05",
+          "str_06",
+          "str_07",
+          "str_08",
+          "str_09",
+          "str_10",
+          "str_11",
+          "str_12"
+        ],
+        "spearman_rho": 0.5927899844064163,
+        "largest_strategy_difference": {
+          "strategy_a": "str_09",
+          "strategy_b": "str_12",
+          "even_difference": 0.30000000000000004,
+          "odd_difference": 0.10000000000000002,
+          "mean_difference": 0.20000000000000004
+        },
+        "repeatable_10_point_difference": true,
+        "repeatable_pairs": [
+          {
+            "strategy_a": "str_01",
+            "strategy_b": "str_03",
+            "even_difference": 0.10000000000000002,
+            "odd_difference": 0.15000000000000002,
+            "mean_difference": 0.12500000000000003
+          },
+          {
+            "strategy_a": "str_01",
+            "strategy_b": "str_08",
+            "even_difference": 0.10000000000000002,
+            "odd_difference": 0.1,
+            "mean_difference": 0.1
+          },
+          {
+            "strategy_a": "str_01",
+            "strategy_b": "str_12",
+            "even_difference": 0.15000000000000002,
+            "odd_difference": 0.15000000000000002,
+            "mean_difference": 0.15000000000000002
+          },
+          {
+            "strategy_a": "str_03",
+            "strategy_b": "str_04",
+            "even_difference": -0.10000000000000002,
+            "odd_difference": -0.10000000000000002,
+            "mean_difference": -0.10000000000000002
+          },
+          {
+            "strategy_a": "str_03",
+            "strategy_b": "str_05",
+            "even_difference": -0.10000000000000002,
+            "odd_difference": -0.2,
+            "mean_difference": -0.15000000000000002
+          },
+          {
+            "strategy_a": "str_03",
+            "strategy_b": "str_09",
+            "even_difference": -0.25000000000000006,
+            "odd_difference": -0.10000000000000002,
+            "mean_difference": -0.17500000000000004
+          },
+          {
+            "strategy_a": "str_03",
+            "strategy_b": "str_10",
+            "even_difference": -0.2,
+            "odd_difference": -0.09999999999999999,
+            "mean_difference": -0.15
+          },
+          {
+            "strategy_a": "str_04",
+            "strategy_b": "str_12",
+            "even_difference": 0.15000000000000002,
+            "odd_difference": 0.10000000000000002,
+            "mean_difference": 0.12500000000000003
+          },
+          {
+            "strategy_a": "str_05",
+            "strategy_b": "str_08",
+            "even_difference": 0.10000000000000002,
+            "odd_difference": 0.15,
+            "mean_difference": 0.125
+          },
+          {
+            "strategy_a": "str_05",
+            "strategy_b": "str_12",
+            "even_difference": 0.15000000000000002,
+            "odd_difference": 0.2,
+            "mean_difference": 0.17500000000000002
+          },
+          {
+            "strategy_a": "str_07",
+            "strategy_b": "str_09",
+            "even_difference": -0.20000000000000004,
+            "odd_difference": -0.10000000000000002,
+            "mean_difference": -0.15000000000000002
+          },
+          {
+            "strategy_a": "str_07",
+            "strategy_b": "str_10",
+            "even_difference": -0.15,
+            "odd_difference": -0.09999999999999999,
+            "mean_difference": -0.125
+          },
+          {
+            "strategy_a": "str_09",
+            "strategy_b": "str_12",
+            "even_difference": 0.30000000000000004,
+            "odd_difference": 0.10000000000000002,
+            "mean_difference": 0.20000000000000004
+          },
+          {
+            "strategy_a": "str_10",
+            "strategy_b": "str_12",
+            "even_difference": 0.25,
+            "odd_difference": 0.09999999999999999,
+            "mean_difference": 0.175
+          }
+        ],
+        "status": "ok"
+      }
+    }
+  },
+  "notes": [
+    "Fallbacks are excluded from action and violation rates and all strategy estimates.",
+    "Wilson intervals describe individual rates; they do not adjust for multiple comparisons.",
+    "Repeatable differences are a screening target, not a significance test."
+  ]
+}

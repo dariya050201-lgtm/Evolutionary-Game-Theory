@@ -1,0 +1,21 @@
+{
+  "dry_run": false,
+  "seed": 0,
+  "models": {
+    "gpt-5-nano-2025-08-07": {
+      "name": "gpt-5-nano-2025-08-07",
+      "api": "responses",
+      "reasoning": true,
+      "temperature": null,
+      "top_p": null,
+      "max_output_tokens": 2048,
+      "reasoning_effort": "low",
+      "reasoning_summary": "auto",
+      "price_input_per_mtok": 0.05,
+      "price_cached_input_per_mtok": 0.005,
+      "price_output_per_mtok": 0.4,
+      "price_source": "https://developers.openai.com/api/docs/models/gpt-5-nano accessed 2026-11-03, standard text tokens",
+      "notes": "The nano model page omits effort levels. The GPT-5 model page lists minimal as the lowest effort: https://developers.openai.com/api/docs/models/gpt-5 . Official guidance explicitly includes nano in minimal reasoning support: https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_new_params_and_tools . Both accessed 2026-11-03. Gate 1 setting chosen by the supervisor on 2026-11-03: effort low with a 2048-token cap (smoke cap check: up to 964 output tokens at low effort, 100 percent truncation at 64). Replaces gpt-4.1 as the second Gate 1 model; see gate1/MODEL_SELECTION.md."
+    }
+  }
+}

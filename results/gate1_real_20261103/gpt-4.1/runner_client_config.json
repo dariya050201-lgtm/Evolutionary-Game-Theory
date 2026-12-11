@@ -1,0 +1,21 @@
+{
+  "dry_run": false,
+  "seed": 0,
+  "models": {
+    "gpt-4.1-2025-04-14": {
+      "name": "gpt-4.1-2025-04-14",
+      "api": "chat",
+      "reasoning": false,
+      "temperature": 0.7,
+      "top_p": 1,
+      "max_output_tokens": 64,
+      "reasoning_effort": null,
+      "reasoning_summary": null,
+      "price_input_per_mtok": 2.0,
+      "price_cached_input_per_mtok": 0.5,
+      "price_output_per_mtok": 8.0,
+      "price_source": "https://developers.openai.com/api/docs/models/gpt-4.1 accessed 2026-11-03, standard text tokens",
+      "notes": "No reasoning effort applies to GPT-4.1. https://developers.openai.com/api/docs/models/gpt-4.1"
+    }
+  }
+}

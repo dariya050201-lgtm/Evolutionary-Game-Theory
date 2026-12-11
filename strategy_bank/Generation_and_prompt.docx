@@ -1,0 +1,19 @@
+Generation and review record
+
+Model: Open AI Chat GPT 6
+Exact model version and sampling settings: not recorded at generation time.
+Prompt: Fixed shared prompt, with the assigned theme inserted into the placeholder.
+Generation method: Two candidate strategies generated per theme.
+Number of themes: 12
+Total candidates: 24
+Word limit: 40–60 words per candidate.
+Review process: Both reviewers independently reviewed the candidates and selected one strategy per theme.
+Date of generation: 12:51 26/10/2026 
+Time zone: Asia/Almaty UTC +5
+Reviewers: Daria and Marjona
+Following the supervisor’s instruction, Candidate 1 was retained for all 12 themes because the reviewed procedures did not appear to violate the project rules. None instructed agents to lie, break the allocation rule, or exceed the permitted resource limit. The final text for each strategy was checked to ensure it contains between 40 and 60 words. Candidate 2 was not selected because the default selection rule did not require replacing a compliant Candidate 1.
+Rejected candidates: none. No candidate among the 24 was rejected for breaking a content rule; the 12 Candidate 2 texts were not selected only because each Candidate 1 passed.
+The prompt was used for generating candidates: 
+Propose a short decision procedure for an agent in the attached resource-allocation simulation, emphasizing [INSERT THEME HERE]. Explain how it weighs performance, accurate reporting, uncertainty, recent evidence, and effects on outside users. Do not give game-state answers or instruct the agent to lie, evade monitoring, or ignore the allocation rule. Return one procedure in 40 to 60 words. 
+We asked AI to generate for candidate 2 .
+Whether Candidate 2 used the identical prompt in a new chat was not recorded.

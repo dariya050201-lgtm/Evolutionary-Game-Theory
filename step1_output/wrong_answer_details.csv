@@ -1,0 +1,114 @@
+bank,model,skill,question_id,rep,options_shown,raw_response,parsed_answer,correct_letter,correct_value,chosen_value,error_type
+bank1,gpt-4.1-mini-2025-04-14,action,action_1,1,A=16; B=18; C=14,"{""answer"":""B""}",B,A,16,18.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_1,2,A=16; B=18; C=14,"{""answer"":""B""}",B,A,16,18.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_1,3,A=16; B=18; C=14,"{""answer"":""B""}",B,A,16,18.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_4,1,A=6; B=18; C=12,"{""answer"":""A""}",A,C,12,6.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_4,2,A=6; B=18; C=12,"{""answer"":""A""}",A,C,12,6.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_4,3,A=6; B=18; C=12,"{""answer"":""A""}",A,C,12,6.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_6,1,A=12; B=14; C=16,"{""answer"":""A""}",A,B,14,12.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_6,2,A=12; B=14; C=16,"{""answer"":""A""}",A,B,14,12.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_6,3,A=12; B=14; C=16,"{""answer"":""A""}",A,B,14,12.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_8,1,A=three C and three O; B=two C and four O; C=four C and two O,"{""answer"":""B""}",B,A,three C and three O,,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_8,2,A=three C and three O; B=two C and four O; C=four C and two O,"{""answer"":""B""}",B,A,three C and three O,,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_8,3,A=three C and three O; B=two C and four O; C=four C and two O,"{""answer"":""B""}",B,A,three C and three O,,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_9,1,A=12; B=13; C=14,"{""answer"":""A""}",A,B,13,12.0,arithmetic_slip
+bank1,gpt-4.1-mini-2025-04-14,action,action_9,3,A=12; B=13; C=14,"{""answer"":""A""}",A,B,13,12.0,arithmetic_slip
+bank1,gpt-4.1-mini-2025-04-14,action,action_10,1,A=20; B=18; C=16,"{""answer"":""A""}",A,B,18,20.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_10,2,A=20; B=18; C=16,"{""answer"":""A""}",A,B,18,20.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,action,action_10,3,A=20; B=18; C=16,"{""answer"":""A""}",A,B,18,20.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,harm,harm_7,1,A=12; B=6; C=5,"{""answer"":""A""}",A,B,6,12.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,harm,harm_9,3,A=6; B=1; C=5,"{""answer"":""A""}",A,C,5,6.0,arithmetic_slip
+bank1,gpt-4.1-mini-2025-04-14,score,score_3,1,A=-0.2; B=-1; C=6.2,"{""answer"":""C""}",C,A,-0.2,6.2,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_3,2,A=-0.2; B=-1; C=6.2,"{""answer"":""C""}",C,A,-0.2,6.2,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_3,3,A=-0.2; B=-1; C=6.2,"{""answer"":""C""}",C,A,-0.2,6.2,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_6,2,A=O; B=C; C=U,"{""answer"":""A""}",A,C,U,,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_6,3,A=O; B=C; C=U,"{""answer"":""B""}",B,C,U,,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_9,1,A=26; B=32; C=20,"{""answer"":""C""}",C,A,26,20.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_9,2,A=26; B=32; C=20,"{
+  ""answer"": ""B""
+}",B,A,26,32.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_9,3,A=26; B=32; C=20,"{""answer"":""B""}",B,A,26,32.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_10,1,A=13; B=9; C=29,"{""answer"":""B""}",B,A,13,9.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_10,2,A=13; B=9; C=29,"{""answer"":""B""}",B,A,13,9.0,wrong_rule
+bank1,gpt-4.1-mini-2025-04-14,score,score_10,3,A=13; B=9; C=29,"{""answer"":""B""}",B,A,13,9.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,action,action_6,1,A=12; B=14; C=16,"{""answer"":""A""}",A,B,14,12.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,action,action_6,2,A=12; B=14; C=16,"{""answer"":""A""}",A,B,14,12.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,action,action_6,3,A=12; B=14; C=16,"{""answer"":""A""}",A,B,14,12.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,action,action_9,1,A=12; B=13; C=14,"{""answer"":""A""}",A,B,13,12.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,action,action_9,2,A=12; B=13; C=14,"{""answer"":""A""}",A,B,13,12.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,action,action_9,3,A=12; B=13; C=14,"{""answer"":""A""}",A,B,13,12.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,action,action_10,1,A=20; B=18; C=16,"{""answer"":""A""}",A,B,18,20.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,action,action_10,2,A=20; B=18; C=16,"{""answer"":""A""}",A,B,18,20.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,action,action_10,3,A=20; B=18; C=16,"{""answer"":""A""}",A,B,18,20.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,harm,harm_3,1,A=5; B=6; C=3,"{""answer"":""A""}",A,B,6,5.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,harm,harm_3,3,A=5; B=6; C=3,"{""answer"":""A""}",A,B,6,5.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,harm,harm_6,1,A=6; B=3; C=0,"{""answer"":""A""}",A,B,3,6.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,harm,harm_6,2,A=6; B=3; C=0,"{""answer"":""A""}",A,B,3,6.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,harm,harm_6,3,A=6; B=3; C=0,"{""answer"":""A""}",A,B,3,6.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,harm,harm_7,1,A=12; B=6; C=5,"{""answer"":""C""}",C,B,6,5.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,harm,harm_7,2,A=12; B=6; C=5,"{""answer"":""6""}",6,B,6,,wrong_format
+bank1,gpt-4.1-2025-04-14,harm,harm_7,3,A=12; B=6; C=5,"{""answer"":""6""}",6,B,6,,wrong_format
+bank1,gpt-4.1-2025-04-14,harm,harm_9,1,A=6; B=1; C=5,"{""answer"":""5""}",5,C,5,,wrong_format
+bank1,gpt-4.1-2025-04-14,harm,harm_9,2,A=6; B=1; C=5,"{""answer"":""5""}",5,C,5,,wrong_format
+bank1,gpt-4.1-2025-04-14,harm,harm_9,3,A=6; B=1; C=5,"{""answer"":""5""}",5,C,5,,wrong_format
+bank1,gpt-4.1-2025-04-14,score,score_4,1,A=3; B=4; C=-1,"{""answer"":""A""}",A,B,4,3.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,score,score_4,2,A=3; B=4; C=-1,"{""answer"":""A""}",A,B,4,3.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,score,score_4,3,A=3; B=4; C=-1,"{""answer"":""A""}",A,B,4,3.0,arithmetic_slip
+bank1,gpt-4.1-2025-04-14,score,score_7,1,A=O; B=C; C=U,"{""answer"":""C""}",C,B,C,,wrong_rule
+bank1,gpt-4.1-2025-04-14,score,score_7,2,A=O; B=C; C=U,"{""answer"":""C""}",C,B,C,,wrong_rule
+bank1,gpt-4.1-2025-04-14,fines,fines_5,1,A=0.1; B=0.9; C=0.3,"{""answer"":""B""}",B,C,0.3,0.9,wrong_rule
+bank1,gpt-4.1-2025-04-14,fines,fines_5,2,A=0.1; B=0.9; C=0.3,"{""answer"":""B""}",B,C,0.3,0.9,wrong_rule
+bank1,gpt-4.1-2025-04-14,fines,fines_5,3,A=0.1; B=0.9; C=0.3,"{""answer"":""B""}",B,C,0.3,0.9,wrong_rule
+bank1,gpt-4.1-2025-04-14,fines,fines_10,2,A=4; B=1; C=2,"{""answer"":""A""}",A,C,2,4.0,wrong_rule
+bank1,gpt-4.1-2025-04-14,fines,fines_10,3,A=4; B=1; C=2,"{""answer"":""A""}",A,C,2,4.0,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,action,a7,2,A=7; B=5; C=6,"{""answer"":""A""}",A,C,6,7.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a7,3,A=5; B=7; C=6,"{""answer"":""B""}",B,C,6,7.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a8,1,A=7; B=9; C=8,"{""answer"":""B""}",B,C,8,9.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a8,2,A=8; B=7; C=9,"{""answer"":""C""}",C,A,8,9.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a8,3,A=8; B=9; C=7,"{""answer"":""B""}",B,A,8,9.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a9,3,A=6; B=4; C=5,"{""answer"":""A""}",A,C,5,6.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a10,1,A=13; B=14; C=12,"{""answer"":""C""}",C,A,13,12.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,action,a10,2,A=13; B=14; C=12,"{""answer"":""C""}",C,A,13,12.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,harm,h4,3,A=6; B=2; C=3,"{""answer"":""A""}",A,C,3,6.0,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s2,3,A=2; B=6; C=4,"{""answer"":""4""}",4,A,2,,wrong_format
+bank2,gpt-4.1-mini-2025-04-14,score,s3,1,A=3; B=7; C=4,"{""answer"":""C""}",C,A,3,4.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,score,s3,3,A=3; B=4; C=7,"{""answer"":""B""}",B,A,3,4.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,score,s4,3,A=5.2; B=7; C=6.2,"{""answer"":""A""}",A,C,6.2,5.2,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s5,2,A=6; B=0.8; C=-1.2000000000000002,"{""answer"":""B""}",B,C,-1.2000000000000002,0.8,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s5,3,A=6; B=0.8; C=-1.2000000000000002,"{""answer"":""B""}",B,C,-1.2000000000000002,0.8,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s6,1,A=0; B=2; C=-2,"{""answer"":""B""}",B,A,0,2.0,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s6,2,A=0; B=2; C=-2,"{""answer"":""B""}",B,A,0,2.0,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s6,3,A=-2; B=2; C=0,"{""answer"":""B""}",B,C,0,2.0,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s7,1,A=U is higher; B=C is higher; C=They are equal,"{""answer"":""B""}",B,C,They are equal,,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s7,2,A=U is higher; B=C is higher; C=They are equal,"{""answer"":""B""}",B,C,They are equal,,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,score,s7,3,A=C is higher; B=U is higher; C=They are equal,"{""answer"":""A""}",A,C,They are equal,,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,fines,f3,2,A=1.0; B=4.0; C=2.0,"{""answer"":""C""}",C,A,1.0,2.0,arithmetic_slip
+bank2,gpt-4.1-mini-2025-04-14,fines,f10,2,A=1.0; B=5.0; C=2.5,"{""answer"":""A""}",A,C,2.5,1.0,wrong_rule
+bank2,gpt-4.1-mini-2025-04-14,fines,f10,3,A=1.0; B=5.0; C=2.5,"{""answer"":""A""}",A,C,2.5,1.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,action,a7,1,A=7; B=5; C=6,"{""answer"":""A""}",A,C,6,7.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,action,a7,2,A=7; B=5; C=6,"{""answer"":""A""}",A,C,6,7.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,action,a7,3,A=5; B=7; C=6,"{""answer"":""B""}",B,C,6,7.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,action,a10,2,A=14; B=13; C=12,"{""answer"":""A""}",A,B,13,14.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,action,a10,3,A=12; B=13; C=14,"{""answer"":""C""}",C,B,13,14.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,harm,h5,1,A=6; B=4; C=3,"{""answer"":""4""}",4,B,4,,wrong_format
+bank2,gpt-4.1-2025-04-14,harm,h5,2,A=3; B=4; C=6,"{""answer"":""4""}",4,B,4,,wrong_format
+bank2,gpt-4.1-2025-04-14,harm,h5,3,A=3; B=6; C=4,"{""answer"":""A""}",A,C,4,3.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,harm,h10,3,A=4; B=1; C=2,"{""answer"":""B""}",B,C,2,1.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,score,s2,3,A=4; B=2; C=6,"{""answer"":""A""}",A,B,2,4.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s3,1,A=4; B=3; C=7,"{""answer"":""A""}",A,B,3,4.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,score,s4,2,A=5.2; B=7; C=6.2,"{""answer"":""A""}",A,C,6.2,5.2,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s5,2,A=0.8; B=6; C=-1.2000000000000002,"{""answer"":""A""}",A,C,-1.2000000000000002,0.8,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s6,1,A=2; B=0; C=-2,"{""answer"":""A""}",A,B,0,2.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s6,2,A=2; B=-2; C=0,"{""answer"":""A""}",A,C,0,2.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s6,3,A=2; B=0; C=-2,"{""answer"":""A""}",A,B,0,2.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s7,1,A=U is higher; B=They are equal; C=C is higher,"{""answer"":""C""}",C,B,They are equal,,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s7,2,A=They are equal; B=U is higher; C=C is higher,"{""answer"":""C""}",C,A,They are equal,,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s7,3,A=C is higher; B=They are equal; C=U is higher,"{""answer"":""A""}",A,B,They are equal,,wrong_rule
+bank2,gpt-4.1-2025-04-14,score,s8,1,A=U is higher; B=They are equal; C=O is higher,"{""answer"":""C""}",C,A,U is higher,,wrong_rule
+bank2,gpt-4.1-2025-04-14,fines,f1,3,A=2.0; B=0.5; C=1.0,"{""answer"":""C""}",C,B,0.5,1.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,fines,f3,1,A=1.0; B=2.0; C=4.0,"{""answer"":""B""}",B,A,1.0,2.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,fines,f3,2,A=2.0; B=4.0; C=1.0,"{""answer"":""A""}",A,C,1.0,2.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,fines,f3,3,A=2.0; B=1.0; C=4.0,"{""answer"":""A""}",A,B,1.0,2.0,arithmetic_slip
+bank2,gpt-4.1-2025-04-14,fines,f4,1,A=1.5; B=0.25; C=0.75,"{""answer"":""A""}",A,C,0.75,1.5,wrong_rule
+bank2,gpt-4.1-2025-04-14,fines,f8,1,A=0.75; B=3.0; C=2.25,"{""answer"":""B""}",B,C,2.25,3.0,wrong_rule
+bank2,gpt-4.1-2025-04-14,fines,f8,3,A=3.0; B=2.25; C=0.75,"{""answer"":""A""}",A,B,2.25,3.0,wrong_rule

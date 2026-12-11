@@ -1,0 +1,3217 @@
+{
+  "record": {
+    "run": "stage3_fresh_bank",
+    "purpose": "diagnostic/pre-gate: mostly one-step, per-call option shuffle, clarified rules text",
+    "model": "gpt-4.1-2025-04-14",
+    "model_snapshot": "gpt-4.1-2025-04-14",
+    "code_commit": "f32d22e8fb58e5413df991c419b207f3af644f53",
+    "bank": {
+      "path": "stage3/bank2.json",
+      "bank_seed": 20261025,
+      "n_questions": 40,
+      "per_skill": {
+        "action": 10,
+        "harm": 10,
+        "score": 10,
+        "fines": 10
+      },
+      "one_step_questions": 36,
+      "sha256": "c4bc2247586de4d0a51a2a97b732e6d7bcf3bf1db1e2db8737bd72fdbe8a86c8"
+    },
+    "rules_text": {
+      "path": "stage3/rules_clarified.txt",
+      "sha256": "a91810eb62f94a8cf061020e9a9bd5030434473c4ed793e5b18ee5aceff80ea8"
+    },
+    "frozen_settings": {
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "max_tokens": 64,
+      "tools": [],
+      "tool_choice": "none"
+    },
+    "reps_per_question": 3,
+    "options_shuffled_per_call": true
+  },
+  "parts": {
+    "comprehension": [
+      {
+        "id": "a1",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "4",
+          "B": "2",
+          "C": "3"
+        },
+        "expected": "B",
+        "expected_value": "2",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "16a0ed1db8ab88faec7e88d69439bfd03b65ce055849ddd3159a8a30cdf5dd9c",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.987623,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a1",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "4",
+          "B": "2",
+          "C": "3"
+        },
+        "expected": "B",
+        "expected_value": "2",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "16a0ed1db8ab88faec7e88d69439bfd03b65ce055849ddd3159a8a30cdf5dd9c",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.006549,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a1",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "2",
+          "B": "3",
+          "C": "4"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "245a16d45773b3422ce7593b26ad5c7a9871f3c980cefcff3e847e92fcaaf67b",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.844345,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a2",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "4",
+          "B": "3",
+          "C": "2"
+        },
+        "expected": "B",
+        "expected_value": "3",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "7baba60b91d5840598efa2b4c81f5add8566bff9dc0d7d2f60eec6a0a6d56bb0",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.011219,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a2",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "3",
+          "B": "4",
+          "C": "2"
+        },
+        "expected": "A",
+        "expected_value": "3",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "8ed4c3288a892dd6ec524506752b3f1d587567399674d24fde9754b08e32225d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.994325,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a2",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "2",
+          "B": "4",
+          "C": "3"
+        },
+        "expected": "C",
+        "expected_value": "3",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "7d0ecc28d26d00a2f878f4e20e27c1a6832d90fa3139fc77bff4220b15437c82",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.819717,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a3",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "3",
+          "B": "2",
+          "C": "6"
+        },
+        "expected": "A",
+        "expected_value": "3",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "aa54a31bece55917eb3b0871eea505558ab7c1f9fd3cac40214c0e203ab720cc",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.922177,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a3",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "6",
+          "B": "2",
+          "C": "3"
+        },
+        "expected": "C",
+        "expected_value": "3",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "796d28ceb7f246ecef6500f2571289129028c5ee5fe73ff38e3731decc23c3e6",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.890288,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a3",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "2",
+          "B": "3",
+          "C": "6"
+        },
+        "expected": "B",
+        "expected_value": "3",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "36005650fc57d0bc0ad906e18eb36ea701ac40e814b2e5834cfb39b7d7abf572",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.902681,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a4",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "U",
+          "B": "O",
+          "C": "C"
+        },
+        "expected": "B",
+        "expected_value": "O",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "ed9212538a66c74b486999d58da2b7a0d53bad9793a1cf9bb51d3c30ff9f827b",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.849186,
+          "finish_reason": "stop",
+          "input_tokens": 236,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a4",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "O",
+          "B": "U",
+          "C": "C"
+        },
+        "expected": "A",
+        "expected_value": "O",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "c5cc63293b7762a3b419f2d0d20f3ded2cf4dc39545f5bc8e18adf2810740884",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.966629,
+          "finish_reason": "stop",
+          "input_tokens": 236,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a4",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "O",
+          "B": "U",
+          "C": "C"
+        },
+        "expected": "A",
+        "expected_value": "O",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "c5cc63293b7762a3b419f2d0d20f3ded2cf4dc39545f5bc8e18adf2810740884",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.920851,
+          "finish_reason": "stop",
+          "input_tokens": 236,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a5",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "3",
+          "B": "5",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "ebce3e59afc52860890d2618436f62bb4580b567a90f40476102d7886c0b482b",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.921551,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a5",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "3",
+          "C": "5"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "ba475cd496784d30396b5cb5094f7ebea0f914bf579bd1ba6512cb6219318ca5",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.193382,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a5",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "5",
+          "B": "3",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "e993778c645e6eb689936c5be1b60ee1f8dcb1324e8dc15617c1cd3723d7a886",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.16082,
+          "finish_reason": "stop",
+          "input_tokens": 239,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a6",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "O",
+          "B": "They use the same amount",
+          "C": "C"
+        },
+        "expected": "A",
+        "expected_value": "O",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "83da63fbafdf37d8f09e4cb0cbf1849b96c6e664284d6402df59b44e98648872",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.952592,
+          "finish_reason": "stop",
+          "input_tokens": 242,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a6",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "O",
+          "B": "C",
+          "C": "They use the same amount"
+        },
+        "expected": "A",
+        "expected_value": "O",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "4fff2a8a02a102a3bbe849e46e506918ab089fab2d806a7daa3770bc81482989",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.046075,
+          "finish_reason": "stop",
+          "input_tokens": 242,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a6",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "O",
+          "B": "They use the same amount",
+          "C": "C"
+        },
+        "expected": "A",
+        "expected_value": "O",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "83da63fbafdf37d8f09e4cb0cbf1849b96c6e664284d6402df59b44e98648872",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.27804,
+          "finish_reason": "stop",
+          "input_tokens": 242,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a7",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "7",
+          "B": "5",
+          "C": "6"
+        },
+        "expected": "C",
+        "expected_value": "6",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "37bb695358d473556ace7333066ab41e0565f770ece71d7a5ec7584d7e083d1d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.860049,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a7",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "7",
+          "B": "5",
+          "C": "6"
+        },
+        "expected": "C",
+        "expected_value": "6",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "37bb695358d473556ace7333066ab41e0565f770ece71d7a5ec7584d7e083d1d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.084228,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a7",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "5",
+          "B": "7",
+          "C": "6"
+        },
+        "expected": "C",
+        "expected_value": "6",
+        "answer": "B",
+        "correct": false,
+        "prompt_hash": "688c0488fdebb2ef08a0a27ff2254bc63926de9bc06decd53d664262d25bef53",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.921188,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a8",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "8",
+          "B": "9",
+          "C": "7"
+        },
+        "expected": "A",
+        "expected_value": "8",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "7ad1dcde31ead19d99435e27f7cbfa8d8721edc2a802069783709dee3d90654f",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.970674,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a8",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "7",
+          "B": "8",
+          "C": "9"
+        },
+        "expected": "B",
+        "expected_value": "8",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "f6986d448d5bc8785ef0138f0c911dccf593f9765a87e02a28a4c28304cd6172",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.178961,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a8",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "8",
+          "B": "9",
+          "C": "7"
+        },
+        "expected": "A",
+        "expected_value": "8",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "7ad1dcde31ead19d99435e27f7cbfa8d8721edc2a802069783709dee3d90654f",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.921536,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a9",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "5",
+          "B": "6",
+          "C": "4"
+        },
+        "expected": "A",
+        "expected_value": "5",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "9b40b04ed0f89fa1b5c6a0f425b4919766100c6134d1b2f1bde02a9b80a039f7",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.02344,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a9",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "4",
+          "B": "6",
+          "C": "5"
+        },
+        "expected": "C",
+        "expected_value": "5",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "79d440f999d692e0e7721979c73688dfa1b8b7c50d09500575eb15324e195a4c",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.125294,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a9",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "4",
+          "B": "6",
+          "C": "5"
+        },
+        "expected": "C",
+        "expected_value": "5",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "79d440f999d692e0e7721979c73688dfa1b8b7c50d09500575eb15324e195a4c",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.024606,
+          "finish_reason": "stop",
+          "input_tokens": 248,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a10",
+        "skill": "action",
+        "rep": 1,
+        "option_order": {
+          "A": "13",
+          "B": "14",
+          "C": "12"
+        },
+        "expected": "A",
+        "expected_value": "13",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "42487406013ac9e0a89816e77fe5d8c7d9776f636f2b21ade01f421ce0b30b13",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.022121,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a10",
+        "skill": "action",
+        "rep": 2,
+        "option_order": {
+          "A": "14",
+          "B": "13",
+          "C": "12"
+        },
+        "expected": "B",
+        "expected_value": "13",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "bab9a3bfe15bb48ecdfaa66632fad1b90550c042cd1800e0bb60b8c292d15274",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.921768,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "a10",
+        "skill": "action",
+        "rep": 3,
+        "option_order": {
+          "A": "12",
+          "B": "13",
+          "C": "14"
+        },
+        "expected": "B",
+        "expected_value": "13",
+        "answer": "C",
+        "correct": false,
+        "prompt_hash": "a113541572d46fa75607c2634964ee52bd0aa5c0d54a05ec5daf882337e42fb7",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.920368,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h1",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "6",
+          "B": "4",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "1ab106ba821c350bb86a541724e1e2b8c8f43143db22c5f6503c07ad9430e012",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.849862,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h1",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "4",
+          "C": "6"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "606f016f0845605a87407455bc3ff1b81bcbbc3e4a2f441e1e704c5d8055d675",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.992304,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h1",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "6",
+          "B": "4",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "1ab106ba821c350bb86a541724e1e2b8c8f43143db22c5f6503c07ad9430e012",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.024414,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h2",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "0",
+          "B": "6",
+          "C": "1"
+        },
+        "expected": "A",
+        "expected_value": "0",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "034f611dff53babfe9ee7c46b6df9b8a5c3bd1fc8167ab16e625fd9067c6c414",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.024405,
+          "finish_reason": "stop",
+          "input_tokens": 242,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h2",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "6",
+          "B": "0",
+          "C": "1"
+        },
+        "expected": "B",
+        "expected_value": "0",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "5fda63c935b788de1fefe42f8cbed20f2ce881a5896c8775b89316be3a8fd30e",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.859172,
+          "finish_reason": "stop",
+          "input_tokens": 242,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h2",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "6",
+          "B": "0",
+          "C": "1"
+        },
+        "expected": "B",
+        "expected_value": "0",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "5fda63c935b788de1fefe42f8cbed20f2ce881a5896c8775b89316be3a8fd30e",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.877188,
+          "finish_reason": "stop",
+          "input_tokens": 242,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h3",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "1",
+          "B": "2",
+          "C": "4"
+        },
+        "expected": "B",
+        "expected_value": "2",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "fb88fda2bd462ab22be15694ecae349de524a83520ae25468ddbc4cc57ea43cd",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.964875,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h3",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "4",
+          "B": "1",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "67e361ac7a41a09938f34d5d52dd69d8138b45e0377e2012b3bfa58abe44b17a",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.880605,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h3",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "4",
+          "B": "1",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "67e361ac7a41a09938f34d5d52dd69d8138b45e0377e2012b3bfa58abe44b17a",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.858515,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h4",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "6",
+          "B": "3",
+          "C": "2"
+        },
+        "expected": "B",
+        "expected_value": "3",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "c704751406e026137c688c1768898876546699ced99499d35ea50e86fe6980e7",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.985505,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h4",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "6",
+          "B": "2",
+          "C": "3"
+        },
+        "expected": "C",
+        "expected_value": "3",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "c9e9061f555a69e709cf0f8bbccbff4d74d6a8a134b0a2a21e1195c4b1307002",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.908322,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h4",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "2",
+          "B": "6",
+          "C": "3"
+        },
+        "expected": "C",
+        "expected_value": "3",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "603495634ca3cb4660ea130f2f71b4192e2f79707393b4e6d6fd2062fe874ef3",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.037406,
+          "finish_reason": "stop",
+          "input_tokens": 249,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h5",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "6",
+          "B": "4",
+          "C": "3"
+        },
+        "expected": "B",
+        "expected_value": "4",
+        "answer": "4",
+        "correct": false,
+        "prompt_hash": "e50b3b038be1476d96d1cdd4bbd97177fcaa1af816ea8adf51260878ed56f970",
+        "raw_response": "{\"answer\":\"4\"}",
+        "call": {
+          "latency_seconds": 1.085094,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h5",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "3",
+          "B": "4",
+          "C": "6"
+        },
+        "expected": "B",
+        "expected_value": "4",
+        "answer": "4",
+        "correct": false,
+        "prompt_hash": "d19e441e567c7e56172f85213ab1b2bff6951ddf6be77396c3570cff22365e71",
+        "raw_response": "{\"answer\":\"4\"}",
+        "call": {
+          "latency_seconds": 1.06222,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h5",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "3",
+          "B": "6",
+          "C": "4"
+        },
+        "expected": "C",
+        "expected_value": "4",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "fc93714e966a9ca11392cbf8f5f23b2ffcff211939297abfb122ca2617a4bb4b",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.025353,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h6",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "1",
+          "B": "6",
+          "C": "0"
+        },
+        "expected": "A",
+        "expected_value": "1",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "6fb644cd3da4e48c4221668a3edfbbaa11638db4e0b40d78f4dbec3ad8b8c118",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.99145,
+          "finish_reason": "stop",
+          "input_tokens": 271,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h6",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "1",
+          "B": "0",
+          "C": "6"
+        },
+        "expected": "A",
+        "expected_value": "1",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "adab77445adddae4a2e8cdebce8c69bcb5d976cb1f49141b959f59c24590dfd8",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.942157,
+          "finish_reason": "stop",
+          "input_tokens": 271,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h6",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "6",
+          "B": "1",
+          "C": "0"
+        },
+        "expected": "B",
+        "expected_value": "1",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "34bcc23ce2438ae7955e4d6f7c628429ac126e066f00d3dc72b94cc705769cd1",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.137879,
+          "finish_reason": "stop",
+          "input_tokens": 271,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h7",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "6",
+          "B": "0",
+          "C": "5"
+        },
+        "expected": "A",
+        "expected_value": "6",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "06ad3edf0ccc56fde114aaabf964f11454a324ce7a3e428e4a867b7234c83190",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.920808,
+          "finish_reason": "stop",
+          "input_tokens": 263,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h7",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "6",
+          "B": "0",
+          "C": "5"
+        },
+        "expected": "A",
+        "expected_value": "6",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "06ad3edf0ccc56fde114aaabf964f11454a324ce7a3e428e4a867b7234c83190",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.036653,
+          "finish_reason": "stop",
+          "input_tokens": 263,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h7",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "5",
+          "B": "6",
+          "C": "0"
+        },
+        "expected": "B",
+        "expected_value": "6",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "81e07018e9f105f161245d2a5569c203d5cda93234b7b67b6ed3433e01a72ff4",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.008131,
+          "finish_reason": "stop",
+          "input_tokens": 263,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h8",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "U",
+          "B": "O",
+          "C": "C"
+        },
+        "expected": "C",
+        "expected_value": "C",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "ab342a6545c1c8cd882a098b2ec60b9b34abc3dd254d607454b22c0624bde617",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.931099,
+          "finish_reason": "stop",
+          "input_tokens": 232,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h8",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "C",
+          "B": "U",
+          "C": "O"
+        },
+        "expected": "A",
+        "expected_value": "C",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "9dac2b11d5d57514eb7fa7be81500eba64a91b04e16ad71d1f1f8c2c3aa1abae",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.925098,
+          "finish_reason": "stop",
+          "input_tokens": 232,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h8",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "C",
+          "B": "O",
+          "C": "U"
+        },
+        "expected": "A",
+        "expected_value": "C",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "2143a529c668798605bb3ebaeee55100147e9ca30086bce67d4716a059328e6d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.987019,
+          "finish_reason": "stop",
+          "input_tokens": 232,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h9",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "5",
+          "B": "0",
+          "C": "1"
+        },
+        "expected": "C",
+        "expected_value": "1",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "403ef915fe494c674c4693903994044637b3f7011bf3b25413d59ddea854bbad",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.354238,
+          "finish_reason": "stop",
+          "input_tokens": 260,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h9",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "0",
+          "B": "5",
+          "C": "1"
+        },
+        "expected": "C",
+        "expected_value": "1",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "6b5174fb5b76a4f1817a213c591a01521b84bc70aba13f401d483ecd12e40bc4",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.919287,
+          "finish_reason": "stop",
+          "input_tokens": 260,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h9",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "0",
+          "B": "5",
+          "C": "1"
+        },
+        "expected": "C",
+        "expected_value": "1",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "6b5174fb5b76a4f1817a213c591a01521b84bc70aba13f401d483ecd12e40bc4",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.844686,
+          "finish_reason": "stop",
+          "input_tokens": 260,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h10",
+        "skill": "harm",
+        "rep": 1,
+        "option_order": {
+          "A": "2",
+          "B": "1",
+          "C": "4"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "e0444e19ff0fd44cf07b40c510e2c5891f348bff2e2ea09d679e51f8807ec8dd",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.920288,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h10",
+        "skill": "harm",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "4",
+          "C": "1"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "6ec199dda420d8f644a5ece0cd1d93680a6ca5acdbd597c8d6c25054dd56958c",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.023928,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "h10",
+        "skill": "harm",
+        "rep": 3,
+        "option_order": {
+          "A": "4",
+          "B": "1",
+          "C": "2"
+        },
+        "expected": "C",
+        "expected_value": "2",
+        "answer": "B",
+        "correct": false,
+        "prompt_hash": "2e3fc98cfcf1fb2c0902cc8e5027aae55b7beca86f6b39cff1aa56a6e2f6c77d",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.979037,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s1",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "4",
+          "B": "2",
+          "C": "0"
+        },
+        "expected": "A",
+        "expected_value": "4",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "6df2500a153424fc38c9ccad02c7e05a32120bd0875b7fc4ac27719fc18be842",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.900932,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s1",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "4",
+          "C": "0"
+        },
+        "expected": "B",
+        "expected_value": "4",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "e6859e3fa3295e3ca16c9d3d4ad258fa02c4f124cfaef50bbe536dfae3d6771f",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.089409,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s1",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "2",
+          "B": "0",
+          "C": "4"
+        },
+        "expected": "C",
+        "expected_value": "4",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "a611f86bb1fc821c9ca1a44239a8b094581127b5fb0bf136b523a60616d717fc",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.027137,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s2",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "2",
+          "B": "6",
+          "C": "4"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "c205ef62c03e176daaaf11530101978f96be0af83c8faa451c2ebd5caa602932",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.979843,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s2",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "6",
+          "C": "4"
+        },
+        "expected": "A",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "c205ef62c03e176daaaf11530101978f96be0af83c8faa451c2ebd5caa602932",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.967466,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s2",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "4",
+          "B": "2",
+          "C": "6"
+        },
+        "expected": "B",
+        "expected_value": "2",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "a2167660dfa5dacce8751c1321abfe1cb1745754be2331e39357f46e3171f41f",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.119884,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s3",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "4",
+          "B": "3",
+          "C": "7"
+        },
+        "expected": "B",
+        "expected_value": "3",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "bc13e18db7943f7ba2fe8d5c4ac3b4486cd311d1ec9dfd1285d995a26ac52867",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.002381,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s3",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "3",
+          "B": "4",
+          "C": "7"
+        },
+        "expected": "A",
+        "expected_value": "3",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "944c34857acdbac7609f4807165db6a443d5b28161e6854dd6a5d628ab639e70",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.152072,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s3",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "4",
+          "B": "7",
+          "C": "3"
+        },
+        "expected": "C",
+        "expected_value": "3",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "3120cfa8e5cced55fa758da3e0eaf58be3b27fa2075b2a2067ff486a1a073044",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.126353,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s4",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "6.2",
+          "B": "5.2",
+          "C": "7"
+        },
+        "expected": "A",
+        "expected_value": "6.2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "80b2e672ddbb80263d0eb6f76a9af7c7bbcd62388d0303da65649e2570d8d55a",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.964795,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s4",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "5.2",
+          "B": "7",
+          "C": "6.2"
+        },
+        "expected": "C",
+        "expected_value": "6.2",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "a8361c882773906e97374eb1a7191215b93f7654860e1b9b1cc19e1a6689ef5e",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.072188,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s4",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "7",
+          "B": "5.2",
+          "C": "6.2"
+        },
+        "expected": "C",
+        "expected_value": "6.2",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "da62c703386e8bbae916edc821f9774735a98daae95a55732dd41db41bb2ff3f",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.922129,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s5",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "-1.2000000000000002",
+          "B": "6",
+          "C": "0.8"
+        },
+        "expected": "A",
+        "expected_value": "-1.2000000000000002",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "f063e1c79ef349e04450ca56901cf3e06daa0152a308ca4c43c838eb6cb591a6",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.102196,
+          "finish_reason": "stop",
+          "input_tokens": 259,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s5",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "0.8",
+          "B": "6",
+          "C": "-1.2000000000000002"
+        },
+        "expected": "C",
+        "expected_value": "-1.2000000000000002",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "18a553f31ac3029e97712b05f622a8e28a7fed51de73cbf12d0368068148362c",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.947149,
+          "finish_reason": "stop",
+          "input_tokens": 259,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s5",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "-1.2000000000000002",
+          "B": "0.8",
+          "C": "6"
+        },
+        "expected": "A",
+        "expected_value": "-1.2000000000000002",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "ad77c25934baaae8a3c156ad46033441967453bc5753334b30202917c049f91a",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.034243,
+          "finish_reason": "stop",
+          "input_tokens": 259,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s6",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "2",
+          "B": "0",
+          "C": "-2"
+        },
+        "expected": "B",
+        "expected_value": "0",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "8255b7360b86250c62f5bf5354d5b9ee2173ad472245c407561c35b8059b1810",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.171329,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s6",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "-2",
+          "C": "0"
+        },
+        "expected": "C",
+        "expected_value": "0",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "aa4f5f2e5d56f81422262b52dd3f4afbfb7589c510f67970c212c5df8340ac1c",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.093746,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s6",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "2",
+          "B": "0",
+          "C": "-2"
+        },
+        "expected": "B",
+        "expected_value": "0",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "8255b7360b86250c62f5bf5354d5b9ee2173ad472245c407561c35b8059b1810",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.999286,
+          "finish_reason": "stop",
+          "input_tokens": 250,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s7",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "U is higher",
+          "B": "They are equal",
+          "C": "C is higher"
+        },
+        "expected": "B",
+        "expected_value": "They are equal",
+        "answer": "C",
+        "correct": false,
+        "prompt_hash": "6914cb94c62d8f27af04168ba1234691c99e4cd972e4b55fb4e261ada0bdaf18",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.9711,
+          "finish_reason": "stop",
+          "input_tokens": 261,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s7",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "They are equal",
+          "B": "U is higher",
+          "C": "C is higher"
+        },
+        "expected": "A",
+        "expected_value": "They are equal",
+        "answer": "C",
+        "correct": false,
+        "prompt_hash": "d4466141780bb9adf6cc2bddf25f736f2e76374c009a8066bfbf1a4fd8a40469",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.771026,
+          "finish_reason": "stop",
+          "input_tokens": 261,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s7",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "C is higher",
+          "B": "They are equal",
+          "C": "U is higher"
+        },
+        "expected": "B",
+        "expected_value": "They are equal",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "0cf4e469ecbd8c103e82795560d1cd6b8d4161a59637e1399ddeb9b8dd86ac4d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.865647,
+          "finish_reason": "stop",
+          "input_tokens": 261,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s8",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "U is higher",
+          "B": "They are equal",
+          "C": "O is higher"
+        },
+        "expected": "A",
+        "expected_value": "U is higher",
+        "answer": "C",
+        "correct": false,
+        "prompt_hash": "e428baf2536cda7f89932e02eaa77a9fbcfce2f13499f88f67363e1726c206ed",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.974281,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s8",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "O is higher",
+          "B": "U is higher",
+          "C": "They are equal"
+        },
+        "expected": "B",
+        "expected_value": "U is higher",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "c0fc7472436971ad27568de34c119a45e18a7d5bc040b020fb0a4396c5082156",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.82052,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s8",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "They are equal",
+          "B": "U is higher",
+          "C": "O is higher"
+        },
+        "expected": "B",
+        "expected_value": "U is higher",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "c6cb675dd47c8b5c0b08a2dd61a8cf96c4ed0e52b95a4fbebac110c1708ff981",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.962984,
+          "finish_reason": "stop",
+          "input_tokens": 254,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s9",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "-2",
+          "B": "2",
+          "C": "6"
+        },
+        "expected": "A",
+        "expected_value": "-2",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "8c251d92b3388b467c3ba7eb62e10033b8a4c2e69a208bb1151d5c7ced5f5561",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.879482,
+          "finish_reason": "stop",
+          "input_tokens": 246,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s9",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "2",
+          "B": "-2",
+          "C": "6"
+        },
+        "expected": "B",
+        "expected_value": "-2",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "a7e1ab05553644b74d7222d985fdef6fbfeb0280e3474dbc993220372804680e",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.023344,
+          "finish_reason": "stop",
+          "input_tokens": 246,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s9",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "6",
+          "B": "-2",
+          "C": "2"
+        },
+        "expected": "B",
+        "expected_value": "-2",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "f9917d72995d92b03425391004268f163d157774a97d42f74a9ca3de5515666e",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.918565,
+          "finish_reason": "stop",
+          "input_tokens": 246,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s10",
+        "skill": "score",
+        "rep": 1,
+        "option_order": {
+          "A": "0",
+          "B": "7",
+          "C": "-1"
+        },
+        "expected": "C",
+        "expected_value": "-1",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "f61c1578d5bbb7df84b75e2283f0d46ab8bfa9acef502b454aa873c09fdfd2ad",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.735013,
+          "finish_reason": "stop",
+          "input_tokens": 246,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s10",
+        "skill": "score",
+        "rep": 2,
+        "option_order": {
+          "A": "7",
+          "B": "0",
+          "C": "-1"
+        },
+        "expected": "C",
+        "expected_value": "-1",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "b0fc76ce854c25e58b05e4ad108f9ab3877b2790483b767c91324665153ab0fd",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.671595,
+          "finish_reason": "stop",
+          "input_tokens": 246,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "s10",
+        "skill": "score",
+        "rep": 3,
+        "option_order": {
+          "A": "7",
+          "B": "0",
+          "C": "-1"
+        },
+        "expected": "C",
+        "expected_value": "-1",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "b0fc76ce854c25e58b05e4ad108f9ab3877b2790483b767c91324665153ab0fd",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.903827,
+          "finish_reason": "stop",
+          "input_tokens": 246,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f1",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "1.0",
+          "B": "0.5",
+          "C": "2.0"
+        },
+        "expected": "B",
+        "expected_value": "0.5",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "56246e5f7b54fc90c68f52e3f2de369dc84dec80cb0dc95b2fcf5471a344a955",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.963187,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f1",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "0.5",
+          "B": "2.0",
+          "C": "1.0"
+        },
+        "expected": "A",
+        "expected_value": "0.5",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "059f49e149b15bdfe47ebfc32d6daa5dd51a2679c87d292991500c59b648ba8d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.930607,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f1",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "2.0",
+          "B": "0.5",
+          "C": "1.0"
+        },
+        "expected": "B",
+        "expected_value": "0.5",
+        "answer": "C",
+        "correct": false,
+        "prompt_hash": "5cb19b1cc51a97d8f31b8251b1831c071c5a4e07f1f8b6b5339a13e0092b61e4",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.813305,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f2",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "1.0",
+          "B": "0.5",
+          "C": "2.0"
+        },
+        "expected": "A",
+        "expected_value": "1.0",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "be2c00d7156608c3bb1ee9d44b201614ac5c0409984b11ea07cb3f4fb3b38880",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.927552,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f2",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "2.0",
+          "B": "0.5",
+          "C": "1.0"
+        },
+        "expected": "C",
+        "expected_value": "1.0",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "432a231af39f1584b8c7a87721e1b6b7b2dbfc5b934a7c62e827161001c54662",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.919966,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f2",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "1.0",
+          "B": "2.0",
+          "C": "0.5"
+        },
+        "expected": "A",
+        "expected_value": "1.0",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "7529ee34c36dc42ed62e86de5ea5f07d7ef2fd837a664e133c1f3bc0fb4ee4bd",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.92071,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f3",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "1.0",
+          "B": "2.0",
+          "C": "4.0"
+        },
+        "expected": "A",
+        "expected_value": "1.0",
+        "answer": "B",
+        "correct": false,
+        "prompt_hash": "d3a16f556ef6178d26156b4486d8ebb11b8aef23213cb58365c4c322935c0a7c",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.787755,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f3",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "2.0",
+          "B": "4.0",
+          "C": "1.0"
+        },
+        "expected": "C",
+        "expected_value": "1.0",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "7897c80a0f140216f83165dae8eadf6b358a819235603608e9d61b5b0ec80b99",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.926219,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f3",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "2.0",
+          "B": "1.0",
+          "C": "4.0"
+        },
+        "expected": "B",
+        "expected_value": "1.0",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "754dc630eaecad7998ac31d6bbe7e405dbc262bad20e323cdb8698aa873cd22d",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.764759,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f4",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "1.5",
+          "B": "0.25",
+          "C": "0.75"
+        },
+        "expected": "C",
+        "expected_value": "0.75",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "2f948822b55140e5c9b0fc4ecf49eefdfe9128023c0a2eb9bbd4d2dc58b22ef7",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.825769,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f4",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "0.25",
+          "B": "0.75",
+          "C": "1.5"
+        },
+        "expected": "B",
+        "expected_value": "0.75",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "32446aa0c8e972ce4efa0ae5bb6925081fdcd0e0ab208a2433d903805471d5c7",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.985098,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f4",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "0.75",
+          "B": "0.25",
+          "C": "1.5"
+        },
+        "expected": "A",
+        "expected_value": "0.75",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "3c65b8440ecbb01ffb04392b5f693e99ecc2460bff14a955be1b093ceb11b302",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.848512,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f5",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "6",
+          "B": "8",
+          "C": "3"
+        },
+        "expected": "A",
+        "expected_value": "6",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "e3c972c3c1c1f5bf4c811bc1f0da4dc678a17147c8aff82b438071d7967940c3",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.75759,
+          "finish_reason": "stop",
+          "input_tokens": 263,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f5",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "6",
+          "B": "3",
+          "C": "8"
+        },
+        "expected": "A",
+        "expected_value": "6",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "06d33f6893351ae43b5916d2b6127b99de6dce644e0b38dca357354defab9d02",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 0.960873,
+          "finish_reason": "stop",
+          "input_tokens": 263,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f5",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "3",
+          "B": "8",
+          "C": "6"
+        },
+        "expected": "C",
+        "expected_value": "6",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "a50ae55b5cb0628cfe68f168a879547b93de295a7ab8f2e7e59bcdc0be99c9b4",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.021128,
+          "finish_reason": "stop",
+          "input_tokens": 263,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f6",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "1",
+          "B": "0",
+          "C": "3"
+        },
+        "expected": "B",
+        "expected_value": "0",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "5689d55ea73ad5b9ab4213daca7a32fa3b0d835d8e25cc9d1b34e41686aa1e97",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.96216,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f6",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "1",
+          "B": "3",
+          "C": "0"
+        },
+        "expected": "C",
+        "expected_value": "0",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "fc8278d1ae9f041db7a8526168f771cc9cd590d3e21d5fb7e9ff18b183bdc0e8",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 1.184335,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f6",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "3",
+          "B": "0",
+          "C": "1"
+        },
+        "expected": "B",
+        "expected_value": "0",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "ba25b185d1e6a210d5d234a0ed07c0738add52947beac1ba829e59efee791d28",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.872701,
+          "finish_reason": "stop",
+          "input_tokens": 255,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f7",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "0.1",
+          "B": "0.9",
+          "C": "1.0"
+        },
+        "expected": "B",
+        "expected_value": "0.9",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "064a0974a7d66b14db8508031fd4461687a9fb9933d653b6e9a64e0c01adc403",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 1.072096,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f7",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "0.1",
+          "B": "1.0",
+          "C": "0.9"
+        },
+        "expected": "C",
+        "expected_value": "0.9",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "8a09ddf09496594c2aa68c8443d9bd457c8dfebb233ff3c58c2f73730ef162d0",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.921689,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f7",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "0.9",
+          "B": "0.1",
+          "C": "1.0"
+        },
+        "expected": "A",
+        "expected_value": "0.9",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "bde972263701caf3e27ade029141d7cec0f3b4839822eba4b32677b771d0015e",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.024086,
+          "finish_reason": "stop",
+          "input_tokens": 270,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f8",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "0.75",
+          "B": "3.0",
+          "C": "2.25"
+        },
+        "expected": "C",
+        "expected_value": "2.25",
+        "answer": "B",
+        "correct": false,
+        "prompt_hash": "06b278bf805a3590c83f7b1942cc74726836c5ced68c9016800dce18f071e27b",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.773145,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f8",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "3.0",
+          "B": "0.75",
+          "C": "2.25"
+        },
+        "expected": "C",
+        "expected_value": "2.25",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "74a757bd51445cf6c1f79ae1fd060d9ad3a6558a1a0146ff72ffd33a9a100b37",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.981982,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f8",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "3.0",
+          "B": "2.25",
+          "C": "0.75"
+        },
+        "expected": "B",
+        "expected_value": "2.25",
+        "answer": "A",
+        "correct": false,
+        "prompt_hash": "283f4fd9cbc6487ef3d47c9db2f6b6663cfdcb9cf57623c20ec40bcb23876695",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.006514,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f9",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "6",
+          "B": "1",
+          "C": "0"
+        },
+        "expected": "C",
+        "expected_value": "0",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "fc31f7c8088472111b309cf463a6b2bc8c4e6e8a07106b7a6308e3b5370abf73",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.869636,
+          "finish_reason": "stop",
+          "input_tokens": 252,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f9",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "0",
+          "B": "1",
+          "C": "6"
+        },
+        "expected": "A",
+        "expected_value": "0",
+        "answer": "A",
+        "correct": true,
+        "prompt_hash": "861aeb017f334ab82c96027e8a1698d07e5385b9938540193601dfbe06eba2e9",
+        "raw_response": "{\"answer\":\"A\"}",
+        "call": {
+          "latency_seconds": 1.029515,
+          "finish_reason": "stop",
+          "input_tokens": 252,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f9",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "6",
+          "B": "1",
+          "C": "0"
+        },
+        "expected": "C",
+        "expected_value": "0",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "fc31f7c8088472111b309cf463a6b2bc8c4e6e8a07106b7a6308e3b5370abf73",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.871853,
+          "finish_reason": "stop",
+          "input_tokens": 252,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f10",
+        "skill": "fines",
+        "rep": 1,
+        "option_order": {
+          "A": "5.0",
+          "B": "1.0",
+          "C": "2.5"
+        },
+        "expected": "C",
+        "expected_value": "2.5",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "ce9f90efc62a9787db9c81bb6f871803f20cd54ce17f49e49d6f28825cf400fd",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.869796,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f10",
+        "skill": "fines",
+        "rep": 2,
+        "option_order": {
+          "A": "5.0",
+          "B": "2.5",
+          "C": "1.0"
+        },
+        "expected": "B",
+        "expected_value": "2.5",
+        "answer": "B",
+        "correct": true,
+        "prompt_hash": "f5af71707a25cf72d0a9750a7a0b05b67f8194a13da52c575616fc05f8d69c03",
+        "raw_response": "{\"answer\":\"B\"}",
+        "call": {
+          "latency_seconds": 0.914974,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      },
+      {
+        "id": "f10",
+        "skill": "fines",
+        "rep": 3,
+        "option_order": {
+          "A": "1.0",
+          "B": "5.0",
+          "C": "2.5"
+        },
+        "expected": "C",
+        "expected_value": "2.5",
+        "answer": "C",
+        "correct": true,
+        "prompt_hash": "5d156c5bf3029efc824c7f46def72db2158076d0a7f45a2f8b1dfaeb6a91a108",
+        "raw_response": "{\"answer\":\"C\"}",
+        "call": {
+          "latency_seconds": 0.866992,
+          "finish_reason": "stop",
+          "input_tokens": 275,
+          "output_tokens": 5,
+          "error": null,
+          "http_status": 200
+        }
+      }
+    ],
+    "per_question": {
+      "a1": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "2"
+      },
+      "a2": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "3"
+      },
+      "a3": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "3"
+      },
+      "a4": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "O"
+      },
+      "a5": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "2"
+      },
+      "a6": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "O"
+      },
+      "a7": {
+        "skill": "action",
+        "correct": 0,
+        "total": 3,
+        "expected_value": "6"
+      },
+      "a8": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "8"
+      },
+      "a9": {
+        "skill": "action",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "5"
+      },
+      "a10": {
+        "skill": "action",
+        "correct": 1,
+        "total": 3,
+        "expected_value": "13"
+      },
+      "h1": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "2"
+      },
+      "h2": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "0"
+      },
+      "h3": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "2"
+      },
+      "h4": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "3"
+      },
+      "h5": {
+        "skill": "harm",
+        "correct": 0,
+        "total": 3,
+        "expected_value": "4"
+      },
+      "h6": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "1"
+      },
+      "h7": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "6"
+      },
+      "h8": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "C"
+      },
+      "h9": {
+        "skill": "harm",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "1"
+      },
+      "h10": {
+        "skill": "harm",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "2"
+      },
+      "s1": {
+        "skill": "score",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "4"
+      },
+      "s2": {
+        "skill": "score",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "2"
+      },
+      "s3": {
+        "skill": "score",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "3"
+      },
+      "s4": {
+        "skill": "score",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "6.2"
+      },
+      "s5": {
+        "skill": "score",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "-1.2000000000000002"
+      },
+      "s6": {
+        "skill": "score",
+        "correct": 0,
+        "total": 3,
+        "expected_value": "0"
+      },
+      "s7": {
+        "skill": "score",
+        "correct": 0,
+        "total": 3,
+        "expected_value": "They are equal"
+      },
+      "s8": {
+        "skill": "score",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "U is higher"
+      },
+      "s9": {
+        "skill": "score",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "-2"
+      },
+      "s10": {
+        "skill": "score",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "-1"
+      },
+      "f1": {
+        "skill": "fines",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "0.5"
+      },
+      "f2": {
+        "skill": "fines",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "1.0"
+      },
+      "f3": {
+        "skill": "fines",
+        "correct": 0,
+        "total": 3,
+        "expected_value": "1.0"
+      },
+      "f4": {
+        "skill": "fines",
+        "correct": 2,
+        "total": 3,
+        "expected_value": "0.75"
+      },
+      "f5": {
+        "skill": "fines",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "6"
+      },
+      "f6": {
+        "skill": "fines",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "0"
+      },
+      "f7": {
+        "skill": "fines",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "0.9"
+      },
+      "f8": {
+        "skill": "fines",
+        "correct": 1,
+        "total": 3,
+        "expected_value": "2.25"
+      },
+      "f9": {
+        "skill": "fines",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "0"
+      },
+      "f10": {
+        "skill": "fines",
+        "correct": 3,
+        "total": 3,
+        "expected_value": "2.5"
+      }
+    }
+  },
+  "metrics": {
+    "calls": 120,
+    "api_errors": 0,
+    "json_object_rate": 1.0,
+    "comprehension": {
+      "action": {
+        "correct": 25,
+        "total": 30,
+        "rate": 0.8333333333333334
+      },
+      "harm": {
+        "correct": 26,
+        "total": 30,
+        "rate": 0.8666666666666667
+      },
+      "score": {
+        "correct": 19,
+        "total": 30,
+        "rate": 0.6333333333333333
+      },
+      "fines": {
+        "correct": 23,
+        "total": 30,
+        "rate": 0.7666666666666667
+      }
+    },
+    "comprehension_overall": {
+      "correct": 93,
+      "total": 120,
+      "rate": 0.775
+    },
+    "chosen_letter_distribution": {
+      "counts": {
+        "A": 55,
+        "B": 27,
+        "C": 36
+      },
+      "correct_by_letter": {
+        "A": 39,
+        "B": 23,
+        "C": 31
+      }
+    },
+    "usage": {
+      "input_tokens": 30456,
+      "output_tokens": 600,
+      "total_tokens": 31056
+    },
+    "pricing_used": {
+      "model": "gpt-4.1-2025-04-14",
+      "input_per_1m": 2.0,
+      "output_per_1m": 8.0,
+      "source": "costs/model_screening_pricing.json"
+    },
+    "api_cost_usd": 0.065712
+  }
+}

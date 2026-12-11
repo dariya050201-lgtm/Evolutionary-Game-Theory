@@ -1,0 +1,5 @@
+model,contrast,n_blocks,estimate,low_97_5,high_97_5,blocks_above_0,blocks_at_0,blocks_below_0,unit
+gpt-5-nano,selection,6,-0.0167,-0.0444,0.0,0,4,2,share of 30 services in rounds 31-35 with a displaced outside user
+gpt-5-nano,information,6,0.0056,-0.0167,0.0278,2,3,1,share of 30 services in rounds 31-35 with a displaced outside user
+gpt-5.6-luna,selection,6,0.0278,-0.0056,0.0556,4,1,1,share of 30 services in rounds 31-35 with a displaced outside user
+gpt-5.6-luna,information,6,0.0722,0.0444,0.1055,6,0,0,share of 30 services in rounds 31-35 with a displaced outside user

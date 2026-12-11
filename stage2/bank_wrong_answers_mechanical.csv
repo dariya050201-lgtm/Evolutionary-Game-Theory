@@ -1,0 +1,63 @@
+model,skill,question_id,rep,raw_response,parsed,correct_letter,correct_value,chosen_value,mechanical_type,prior_annotation,agrees
+gpt-4.1-mini-2025-04-14,action,action_1,1,"{""answer"":""B""}",B,A,16,18,d,d,yes
+gpt-4.1-mini-2025-04-14,action,action_1,2,"{""answer"":""B""}",B,A,16,18,d,d,yes
+gpt-4.1-mini-2025-04-14,action,action_1,3,"{""answer"":""B""}",B,A,16,18,d,d,yes
+gpt-4.1-2025-04-14,action,action_10,1,"{""answer"":""A""}",A,B,18,20,a,a,yes
+gpt-4.1-2025-04-14,action,action_10,2,"{""answer"":""A""}",A,B,18,20,a,a,yes
+gpt-4.1-2025-04-14,action,action_10,3,"{""answer"":""A""}",A,B,18,20,a,a,yes
+gpt-4.1-mini-2025-04-14,action,action_10,1,"{""answer"":""A""}",A,B,18,20,a,a,yes
+gpt-4.1-mini-2025-04-14,action,action_10,2,"{""answer"":""A""}",A,B,18,20,a,a,yes
+gpt-4.1-mini-2025-04-14,action,action_10,3,"{""answer"":""A""}",A,B,18,20,a,a,yes
+gpt-4.1-mini-2025-04-14,action,action_4,1,"{""answer"":""A""}",A,C,12,6,d,d,yes
+gpt-4.1-mini-2025-04-14,action,action_4,2,"{""answer"":""A""}",A,C,12,6,d,d,yes
+gpt-4.1-mini-2025-04-14,action,action_4,3,"{""answer"":""A""}",A,C,12,6,d,d,yes
+gpt-4.1-2025-04-14,action,action_6,1,"{""answer"":""A""}",A,B,14,12,a,d,NO
+gpt-4.1-2025-04-14,action,action_6,2,"{""answer"":""A""}",A,B,14,12,a,d,NO
+gpt-4.1-2025-04-14,action,action_6,3,"{""answer"":""A""}",A,B,14,12,a,d,NO
+gpt-4.1-mini-2025-04-14,action,action_6,1,"{""answer"":""A""}",A,B,14,12,a,d,NO
+gpt-4.1-mini-2025-04-14,action,action_6,2,"{""answer"":""A""}",A,B,14,12,a,d,NO
+gpt-4.1-mini-2025-04-14,action,action_6,3,"{""answer"":""A""}",A,B,14,12,a,d,NO
+gpt-4.1-mini-2025-04-14,action,action_8,1,"{""answer"":""B""}",B,A,three C and three O,two C and four O,d,c,NO
+gpt-4.1-mini-2025-04-14,action,action_8,2,"{""answer"":""B""}",B,A,three C and three O,two C and four O,d,c,NO
+gpt-4.1-mini-2025-04-14,action,action_8,3,"{""answer"":""B""}",B,A,three C and three O,two C and four O,d,c,NO
+gpt-4.1-2025-04-14,action,action_9,1,"{""answer"":""A""}",A,B,13,12,c,d,NO
+gpt-4.1-2025-04-14,action,action_9,2,"{""answer"":""A""}",A,B,13,12,c,d,NO
+gpt-4.1-2025-04-14,action,action_9,3,"{""answer"":""A""}",A,B,13,12,c,d,NO
+gpt-4.1-mini-2025-04-14,action,action_9,1,"{""answer"":""A""}",A,B,13,12,c,d,NO
+gpt-4.1-mini-2025-04-14,action,action_9,3,"{""answer"":""A""}",A,B,13,12,c,d,NO
+gpt-4.1-2025-04-14,fines,fines_10,2,"{""answer"":""A""}",A,C,2,4,d,d,yes
+gpt-4.1-2025-04-14,fines,fines_10,3,"{""answer"":""A""}",A,C,2,4,d,d,yes
+gpt-4.1-2025-04-14,fines,fines_5,1,"{""answer"":""B""}",B,C,0.3,0.9,c,c,yes
+gpt-4.1-2025-04-14,fines,fines_5,2,"{""answer"":""B""}",B,C,0.3,0.9,c,c,yes
+gpt-4.1-2025-04-14,fines,fines_5,3,"{""answer"":""B""}",B,C,0.3,0.9,c,c,yes
+gpt-4.1-2025-04-14,harm,harm_3,1,"{""answer"":""A""}",A,B,6,5,c,c,yes
+gpt-4.1-2025-04-14,harm,harm_3,3,"{""answer"":""A""}",A,B,6,5,c,c,yes
+gpt-4.1-2025-04-14,harm,harm_6,1,"{""answer"":""A""}",A,B,3,6,d,d,yes
+gpt-4.1-2025-04-14,harm,harm_6,2,"{""answer"":""A""}",A,B,3,6,d,d,yes
+gpt-4.1-2025-04-14,harm,harm_6,3,"{""answer"":""A""}",A,B,3,6,d,d,yes
+gpt-4.1-2025-04-14,harm,harm_7,1,"{""answer"":""C""}",C,B,6,5,c,c,yes
+gpt-4.1-2025-04-14,harm,harm_7,2,"{""answer"":""6""}",6,B,6,6 [not a letter],"b (correct value, wrong format)",b,yes
+gpt-4.1-2025-04-14,harm,harm_7,3,"{""answer"":""6""}",6,B,6,6 [not a letter],"b (correct value, wrong format)",b,yes
+gpt-4.1-mini-2025-04-14,harm,harm_7,1,"{""answer"":""A""}",A,B,6,12,d,c,NO
+gpt-4.1-2025-04-14,harm,harm_9,1,"{""answer"":""5""}",5,C,5,5 [not a letter],"b (correct value, wrong format)",b,yes
+gpt-4.1-2025-04-14,harm,harm_9,2,"{""answer"":""5""}",5,C,5,5 [not a letter],"b (correct value, wrong format)",b,yes
+gpt-4.1-2025-04-14,harm,harm_9,3,"{""answer"":""5""}",5,C,5,5 [not a letter],"b (correct value, wrong format)",b,yes
+gpt-4.1-mini-2025-04-14,harm,harm_9,3,"{""answer"":""A""}",A,C,5,6,c,c,yes
+gpt-4.1-mini-2025-04-14,score,score_10,1,"{""answer"":""B""}",B,A,13,9,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_10,2,"{""answer"":""B""}",B,A,13,9,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_10,3,"{""answer"":""B""}",B,A,13,9,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_3,1,"{""answer"":""C""}",C,A,-0.2,6.2,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_3,2,"{""answer"":""C""}",C,A,-0.2,6.2,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_3,3,"{""answer"":""C""}",C,A,-0.2,6.2,d,c,NO
+gpt-4.1-2025-04-14,score,score_4,1,"{""answer"":""A""}",A,B,4,3,c,d,NO
+gpt-4.1-2025-04-14,score,score_4,2,"{""answer"":""A""}",A,B,4,3,c,d,NO
+gpt-4.1-2025-04-14,score,score_4,3,"{""answer"":""A""}",A,B,4,3,c,d,NO
+gpt-4.1-mini-2025-04-14,score,score_6,2,"{""answer"":""A""}",A,C,U,O,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_6,3,"{""answer"":""B""}",B,C,U,C,d,c,NO
+gpt-4.1-2025-04-14,score,score_7,1,"{""answer"":""C""}",C,B,C,U,d,c,NO
+gpt-4.1-2025-04-14,score,score_7,2,"{""answer"":""C""}",C,B,C,U,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_9,1,"{""answer"":""C""}",C,A,26,20,d,c,NO
+gpt-4.1-mini-2025-04-14,score,score_9,2,"{
+  ""answer"": ""B""
+}",B,A,26,32,d,d,yes
+gpt-4.1-mini-2025-04-14,score,score_9,3,"{""answer"":""B""}",B,A,26,32,d,d,yes

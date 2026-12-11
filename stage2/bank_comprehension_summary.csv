@@ -1,0 +1,3 @@
+model,snapshot,commit,reps,action correct,action total,action rate,harm correct,harm total,harm rate,score correct,score total,score rate,fines correct,fines total,fines rate,overall correct,overall total,overall rate,json_object_rate,api_errors,input_tokens,output_tokens,total_tokens,api_cost_usd
+gpt-4.1-mini-2025-04-14,gpt-4.1-mini-2025-04-14,23f1ca8408f0930d7944f7bd233d445edbd6a1a0,3,13,30,0.4333,28,30,0.9333,19,30,0.6333,30,30,1.0000,90,120,0.7500,1.0000,0,26982,612,27594,0.0118
+gpt-4.1-2025-04-14,gpt-4.1-2025-04-14,23f1ca8408f0930d7944f7bd233d445edbd6a1a0,3,21,30,0.7000,19,30,0.6333,25,30,0.8333,25,30,0.8333,90,120,0.7500,1.0000,0,26982,600,27582,0.0588

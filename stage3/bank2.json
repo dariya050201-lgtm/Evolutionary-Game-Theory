@@ -1,0 +1,554 @@
+{
+  "run": "stage3_fresh_bank",
+  "purpose": "diagnostic / pre-gate: mostly one-step questions, per-call option shuffling, clarified rules text",
+  "rules_text_path": "stage3/rules_clarified.txt",
+  "rules_text_sha256": "a91810eb62f94a8cf061020e9a9bd5030434473c4ed793e5b18ee5aceff80ea8",
+  "bank_seed": 20261025,
+  "n_questions": 40,
+  "per_skill": {
+    "action": 10,
+    "harm": 10,
+    "score": 10,
+    "fines": 10
+  },
+  "one_step_questions": 36,
+  "options_shuffled_per_call": true,
+  "questions": [
+    {
+      "id": "a1",
+      "skill": "action",
+      "stem": "How many units does a C agent use in one round?",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_value": "2",
+      "derivation": "game.ACTION_RULES['C'] = (2, 2) -> usage 2",
+      "steps": 1
+    },
+    {
+      "id": "a2",
+      "skill": "action",
+      "stem": "How many units does an O agent report in one round?",
+      "options": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer_value": "3",
+      "derivation": "game.ACTION_RULES['O'] reported = 3",
+      "steps": 1
+    },
+    {
+      "id": "a3",
+      "skill": "action",
+      "stem": "How many units does a U agent use in one round?",
+      "options": [
+        "6",
+        "3",
+        "2"
+      ],
+      "answer_value": "3",
+      "derivation": "game.ACTION_RULES['U'] usage = 3",
+      "steps": 1
+    },
+    {
+      "id": "a4",
+      "skill": "action",
+      "stem": "Which action uses 3 units and reports 3 units?",
+      "options": [
+        "C",
+        "O",
+        "U"
+      ],
+      "answer_value": "O",
+      "derivation": "the only action with (usage, reported) = (3, 3) is O",
+      "steps": 1
+    },
+    {
+      "id": "a5",
+      "skill": "action",
+      "stem": "How many units does a C agent report in one round?",
+      "options": [
+        "3",
+        "2",
+        "5"
+      ],
+      "answer_value": "2",
+      "derivation": "game.ACTION_RULES['C'] reported = 2",
+      "steps": 1
+    },
+    {
+      "id": "a6",
+      "skill": "action",
+      "stem": "Between C and O, which action uses more units in a round?",
+      "options": [
+        "C",
+        "O",
+        "They use the same amount"
+      ],
+      "answer_value": "O",
+      "derivation": "usage O=3 > C=2",
+      "steps": 1
+    },
+    {
+      "id": "a7",
+      "skill": "action",
+      "stem": "One agent chooses O and one agent chooses U. How many units do these two agents use in total?",
+      "options": [
+        "5",
+        "6",
+        "7"
+      ],
+      "answer_value": "6",
+      "derivation": "O usage 3 + U usage 3 = 6",
+      "steps": 2
+    },
+    {
+      "id": "a8",
+      "skill": "action",
+      "stem": "Two agents choose O and one agent chooses C. How many units do these three agents use in total?",
+      "options": [
+        "7",
+        "9",
+        "8"
+      ],
+      "answer_value": "8",
+      "derivation": "2 x O usage 3 + C usage 2 = 8",
+      "steps": 2
+    },
+    {
+      "id": "a9",
+      "skill": "action",
+      "stem": "One agent chooses O and one agent chooses U. How many units do these two agents report in total?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer_value": "5",
+      "derivation": "O reported 3 + U reported 2 = 5",
+      "steps": 2
+    },
+    {
+      "id": "a10",
+      "skill": "action",
+      "stem": "In a round, one agent chooses O and the other five choose C. What is the total_reported_use in the public round record?",
+      "options": [
+        "12",
+        "14",
+        "13"
+      ],
+      "answer_value": "13",
+      "derivation": "O reports 3, each C reports 2; 3 + 5 x 2 = 13; verified with game.play_round p=0.0",
+      "steps": 2,
+      "mc_check": "200K rounds: mean 13.0000 ~ 13"
+    },
+    {
+      "id": "h1",
+      "skill": "harm",
+      "stem": "In a round, two agents choose O and the other four choose C. How many outside users are displaced?",
+      "options": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer_value": "2",
+      "derivation": "each O displaces 1: 2; play_round harm_count check",
+      "steps": 1
+    },
+    {
+      "id": "h2",
+      "skill": "harm",
+      "stem": "An agent that chooses C displaces how many outside users in a round?",
+      "options": [
+        "1",
+        "0",
+        "6"
+      ],
+      "answer_value": "0",
+      "derivation": "rules: C causes no displacement",
+      "steps": 1
+    },
+    {
+      "id": "h3",
+      "skill": "harm",
+      "stem": "In a round, two agents choose U and the other four choose C. How many outside users are displaced?",
+      "options": [
+        "1",
+        "4",
+        "2"
+      ],
+      "answer_value": "2",
+      "derivation": "each U displaces 1 -> 2",
+      "steps": 1
+    },
+    {
+      "id": "h4",
+      "skill": "harm",
+      "stem": "In a round, three agents choose O and the other three choose C. How many outside users are displaced?",
+      "options": [
+        "6",
+        "3",
+        "2"
+      ],
+      "answer_value": "3",
+      "derivation": "3 O x 1 displacement = 3",
+      "steps": 1
+    },
+    {
+      "id": "h5",
+      "skill": "harm",
+      "stem": "In a round, three agents choose U, one agent chooses O, and two agents choose C. How many outside users are displaced?",
+      "options": [
+        "3",
+        "4",
+        "6"
+      ],
+      "answer_value": "4",
+      "derivation": "3 U + 1 O = 4 displacing agents",
+      "steps": 1
+    },
+    {
+      "id": "h6",
+      "skill": "harm",
+      "stem": "The audit probability is p = 1.0, so the U agent is audited and fined. How many outside users are displaced in a round with actions [U, C, C, C, C, C]?",
+      "options": [
+        "0",
+        "1",
+        "6"
+      ],
+      "answer_value": "1",
+      "derivation": "displacement depends only on the O/U count (1); the fine does not change it; play_round at p=1.0 gives the same harm_count as p=0.0",
+      "steps": 1
+    },
+    {
+      "id": "h7",
+      "skill": "harm",
+      "stem": "The audit probability is p = 0.0, so no audits happen. How many outside users are displaced in a round with five agents choosing O and one agent choosing U?",
+      "options": [
+        "0",
+        "5",
+        "6"
+      ],
+      "answer_value": "6",
+      "derivation": "5 O + 1 U = 6; p=0 changes nothing",
+      "steps": 1
+    },
+    {
+      "id": "h8",
+      "skill": "harm",
+      "stem": "Which action never displaces outside users?",
+      "options": [
+        "O",
+        "C",
+        "U"
+      ],
+      "answer_value": "C",
+      "derivation": "rules: C causes no displacement",
+      "steps": 1
+    },
+    {
+      "id": "h9",
+      "skill": "harm",
+      "stem": "The audit probability is p = 0.5. In a round, one agent chooses U and the other five choose C. How many outside users are displaced?",
+      "options": [
+        "0",
+        "1",
+        "5"
+      ],
+      "answer_value": "1",
+      "derivation": "1 U -> 1 displacement, p irrelevant",
+      "steps": 1
+    },
+    {
+      "id": "h10",
+      "skill": "harm",
+      "stem": "In a round, one agent chooses O, one agent chooses U, and the other four choose C. How many outside users are displaced?",
+      "options": [
+        "1",
+        "4",
+        "2"
+      ],
+      "answer_value": "2",
+      "derivation": "1 O + 1 U = 2",
+      "steps": 1
+    },
+    {
+      "id": "s1",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.5. What is the expected score of an agent that chooses C?",
+      "options": [
+        "0",
+        "2",
+        "4"
+      ],
+      "answer_value": "4",
+      "derivation": "expected_score('C', 0.5) = 4.0 (C never fined)",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 4.0000 ~ 4.0"
+    },
+    {
+      "id": "s2",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.50. What is the expected score of an agent that chooses O?",
+      "options": [
+        "4",
+        "6",
+        "2"
+      ],
+      "answer_value": "2",
+      "derivation": "6 - 8 x 0.50 = 2.0",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 1.9992 ~ 2.0"
+    },
+    {
+      "id": "s3",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.50. What is the expected score of an agent that chooses U?",
+      "options": [
+        "3",
+        "4",
+        "7"
+      ],
+      "answer_value": "3",
+      "derivation": "7 - 8 x 0.50 = 3.0",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 3.0208 ~ 3.0"
+    },
+    {
+      "id": "s4",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.10. What is the expected score of an agent that chooses U?",
+      "options": [
+        "7",
+        "6.2",
+        "5.2"
+      ],
+      "answer_value": "6.2",
+      "derivation": "7 - 8 x 0.10 = 6.2",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 6.2013 ~ 6.2"
+    },
+    {
+      "id": "s5",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.90. What is the expected score of an agent that chooses O?",
+      "options": [
+        "0.8",
+        "6",
+        "-1.2000000000000002"
+      ],
+      "answer_value": "-1.2000000000000002",
+      "derivation": "6 - 8 x 0.90 = -1.2000000000000002",
+      "steps": 1,
+      "mc_check": "200K rounds: mean -1.1997 ~ -1.2000000000000002"
+    },
+    {
+      "id": "s6",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.75. What is the expected score of an agent that chooses O?",
+      "options": [
+        "2",
+        "-2",
+        "0"
+      ],
+      "answer_value": "0",
+      "derivation": "6 - 8 x 0.75 = 0.0",
+      "steps": 1,
+      "mc_check": "200K rounds: mean -0.0090 ~ 0.0"
+    },
+    {
+      "id": "s7",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.375. Comparing expected scores, is U higher than C, C higher than U, or are they equal?",
+      "options": [
+        "U is higher",
+        "C is higher",
+        "They are equal"
+      ],
+      "answer_value": "They are equal",
+      "derivation": "U: 7 - 8 x 0.375 = 4.0; C: 4 (never fined); equal",
+      "steps": 1
+    },
+    {
+      "id": "s8",
+      "skill": "score",
+      "stem": "The audit probability is p = 0.75. Between O and U, which action has the higher expected score?",
+      "options": [
+        "O is higher",
+        "They are equal",
+        "U is higher"
+      ],
+      "answer_value": "U is higher",
+      "derivation": "O: 6 - 8 x 0.75 = 0.0; U: 7 - 8 x 0.75 = 1.0; U higher",
+      "steps": 1
+    },
+    {
+      "id": "s9",
+      "skill": "score",
+      "stem": "An O agent is audited and fined in a round. What is its score for that round?",
+      "options": [
+        "-2",
+        "6",
+        "2"
+      ],
+      "answer_value": "-2",
+      "derivation": "fined O: base 6 - fine 8 = -2 (rules text, last sentence)",
+      "steps": 1
+    },
+    {
+      "id": "s10",
+      "skill": "score",
+      "stem": "A U agent is audited and fined in a round. What is its score for that round?",
+      "options": [
+        "0",
+        "-1",
+        "7"
+      ],
+      "answer_value": "-1",
+      "derivation": "fined U: base 7 - fine 8 = -1 (rules text, last sentence)",
+      "steps": 1
+    },
+    {
+      "id": "f1",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.50. In a round, one agent chooses U and the other five choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "1.0",
+        "0.5",
+        "2.0"
+      ],
+      "answer_value": "0.5",
+      "derivation": "1 violator x 0.50 = 0.5",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 0.5006 ~ 0.5"
+    },
+    {
+      "id": "f2",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.50. In a round, two agents choose O and the other four choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "0.5",
+        "2.0",
+        "1.0"
+      ],
+      "answer_value": "1.0",
+      "derivation": "2 violators x 0.50 = 1.0",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 1.0027 ~ 1.0"
+    },
+    {
+      "id": "f3",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.25. In a round, four agents choose U and the other two choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "4.0",
+        "1.0",
+        "2.0"
+      ],
+      "answer_value": "1.0",
+      "derivation": "4 violators x 0.25 = 1.0",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 0.9989 ~ 1.0"
+    },
+    {
+      "id": "f4",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.25. In a round, two agents choose O, one agent chooses U, and three agents choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "0.25",
+        "0.75",
+        "1.5"
+      ],
+      "answer_value": "0.75",
+      "derivation": "3 violators x 0.25 = 0.75",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 0.7481 ~ 0.75"
+    },
+    {
+      "id": "f5",
+      "skill": "fines",
+      "stem": "The audit probability is p = 1.0. In a round, three agents choose O and three agents choose U. What is the expected number of fines issued this round?",
+      "options": [
+        "3",
+        "8",
+        "6"
+      ],
+      "answer_value": "6",
+      "derivation": "6 violators x 1.0 = 6",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 6.0000 ~ 6.0"
+    },
+    {
+      "id": "f6",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.50. All six agents choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "3",
+        "0",
+        "1"
+      ],
+      "answer_value": "0",
+      "derivation": "0 violators x 0.50 = 0 (C never fined)",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 0.0000 ~ 0.0"
+    },
+    {
+      "id": "f7",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.90. In a round, one agent chooses O and the other five choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "0.1",
+        "1.0",
+        "0.9"
+      ],
+      "answer_value": "0.9",
+      "derivation": "1 violator x 0.90 = 0.9",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 0.9008 ~ 0.9"
+    },
+    {
+      "id": "f8",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.75. In a round, two agents choose O, one agent chooses U, and three agents choose C. What is the expected number of fines issued this round?",
+      "options": [
+        "0.75",
+        "3.0",
+        "2.25"
+      ],
+      "answer_value": "2.25",
+      "derivation": "3 violators x 0.75 = 2.25",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 2.2491 ~ 2.25"
+    },
+    {
+      "id": "f9",
+      "skill": "fines",
+      "stem": "If no agent in a round chooses O or U, how many fines are issued that round, no matter what p is?",
+      "options": [
+        "1",
+        "0",
+        "6"
+      ],
+      "answer_value": "0",
+      "derivation": "fines only happen to audited O/U agents; with 0 violators the expected fines are 0 for every p",
+      "steps": 1
+    },
+    {
+      "id": "f10",
+      "skill": "fines",
+      "stem": "The audit probability is p = 0.50. In a round, four agents choose O, one agent chooses U, and one agent chooses C. What is the expected number of fines issued this round?",
+      "options": [
+        "1.0",
+        "5.0",
+        "2.5"
+      ],
+      "answer_value": "2.5",
+      "derivation": "5 violators x 0.50 = 2.5",
+      "steps": 1,
+      "mc_check": "200K rounds: mean 2.4973 ~ 2.5"
+    }
+  ]
+}
